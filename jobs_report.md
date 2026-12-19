@@ -1,16 +1,30 @@
 # Job Scraper Report
-*Generated on: 2026-12-19 10:54:24*
+*Generated on: 2026-12-19 16:46:52*
 
-## AGCO Corporation - Bengaluru, Karnataka, India
+## 66degrees - Bengaluru, Karnataka, India
 | Date | Job Title | Link |
 |---|---|---|
-| 2026-12-04 | Sr Developer, Salesforce | [Apply](https://www.linkedin.com/jobs/view/4487937119) |
-| 2026-11-05 | Sr Developer, Salesforce Integrations | [Apply](https://www.linkedin.com/jobs/view/4479121715) |
+| 2026-12-07 | Salesforce Business Analyst | [Apply](https://www.linkedin.com/jobs/view/4498406669) |
+
+## ACS International India Pvt. Ltd. (ACSII) - Pune Division, Maharashtra, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-07-24 | Salesforce Developer | [Apply](https://www.linkedin.com/jobs/view/4444064154) |
+
+## ADP - Hyderabad, Telangana, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-11 | Salesforce QA Engineer (US Shift) | [Apply](https://www.linkedin.com/jobs/view/4499188589) |
 
 ## AGCO Corporation - Pune/Pimpri-Chinchwad Area
 | Date | Job Title | Link |
 |---|---|---|
 | 2026-12-04 | Sr Developer, Salesforce | [Apply](https://www.linkedin.com/jobs/view/4489209088) |
+
+## AHEAD - Gurugram, Haryana, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-11-04 | Technical Consultant, ServiceNow - ITSM | [Apply](https://www.linkedin.com/jobs/view/4486353996) |
 
 ## AHEAD - India
 | Date | Job Title | Link |
@@ -28,53 +42,27 @@
 |---|---|---|
 | 2026-12-15 | Senior Salesforce Developer | [Apply](https://www.linkedin.com/jobs/view/4500720242) |
 
-## AXA Global Business Services (AXA GBS) - Greater Bengaluru Area
-| Date | Job Title | Link |
-|---|---|---|
-| 2026-12-15 | Salesforce Developer | [Apply](https://www.linkedin.com/jobs/view/4501425317) |
-
-## Accendra Health - Pune District, Maharashtra, India
-| Date | Job Title | Link |
-|---|---|---|
-| 2026-12-02 | Technical Lead – Salesforce Marketing Cloud | [Apply](https://www.linkedin.com/jobs/view/4497623625) |
-
-## Accenture in India - Ahmedabad, Gujarat, India
-| Date | Job Title | Link |
-|---|---|---|
-| 2026-10-30 | Custom Software Engineer | [Apply](https://www.linkedin.com/jobs/view/4485366683) |
-
 ## Accenture in India - Bengaluru, Karnataka, India
 | Date | Job Title | Link |
 |---|---|---|
 | 2026-12-04 | Packaged/SaaS Application Engineer | [Apply](https://www.linkedin.com/jobs/view/4498811816) |
-| 2026-11-25 | Application Support Engineer | [Apply](https://www.linkedin.com/jobs/view/4495219183) |
 | 2026-09-25 | AI Native Software Engineer | [Apply](https://www.linkedin.com/jobs/view/4448354829) |
-| 2026-09-25 | Custom Software Engineer | [Apply](https://www.linkedin.com/jobs/view/4448356547) |
 
 ## Accenture in India - Greater Kolkata Area
 | Date | Job Title | Link |
 |---|---|---|
-| 2026-09-25 | Custom Software Engineer | [Apply](https://www.linkedin.com/jobs/view/4448604237) |
-
-## Accenture in India - Gurugram, Haryana, India
-| Date | Job Title | Link |
-|---|---|---|
-| 2026-09-25 | Technology Architect | [Apply](https://www.linkedin.com/jobs/view/4461139504) |
+| 2026-10-26 | Custom Software Engineer | [Apply](https://www.linkedin.com/jobs/view/4483544778) |
 
 ## Accenture in India - Hyderabad, Telangana, India
 | Date | Job Title | Link |
 |---|---|---|
 | 2026-11-18 | Packaged/SaaS Application Engineer | [Apply](https://www.linkedin.com/jobs/view/4492042951) |
+| 2026-09-25 | Custom Software Engineer | [Apply](https://www.linkedin.com/jobs/view/4448362006) |
 
 ## Accenture in India - Kochi, Kerala, India
 | Date | Job Title | Link |
 |---|---|---|
 | 2026-09-25 | Salesforce B2B Commerce Lead | [Apply](https://www.linkedin.com/jobs/view/4468802834) |
-
-## Accenture in India - Mumbai Metropolitan Region
-| Date | Job Title | Link |
-|---|---|---|
-| 2026-12-09 | Campaign Management Analyst | [Apply](https://www.linkedin.com/jobs/view/4492060237) |
 
 ## Accenture in India - Nagpur, Maharashtra, India
 | Date | Job Title | Link |
@@ -116,7 +104,6 @@
 ## AgileEngine - Gurgaon, Haryana, India
 | Date | Job Title | Link |
 |---|---|---|
-| 2026-12-15 | Senior Salesforce Engineer ID101230 | [Apply](https://www.linkedin.com/jobs/view/4501803042) |
 | 2026-11-19 | Senior Salesforce Developer ID101229 | [Apply](https://www.linkedin.com/jobs/view/4492183488) |
 
 ## AgileEngine - Hyderabad, Telangana, India
@@ -134,16 +121,10 @@
 |---|---|---|
 | 2026-12-15 | Senior Salesforce Engineer ID101230 | [Apply](https://www.linkedin.com/jobs/view/4501481862) |
 
-## AgileEngine - Jaipur, Rajasthan, India
-| Date | Job Title | Link |
-|---|---|---|
-| 2026-11-19 | Senior Salesforce Developer ID101229 | [Apply](https://www.linkedin.com/jobs/view/4492183494) |
-
 ## AgileEngine - Jalalabad, Uttar Pradesh, India
 | Date | Job Title | Link |
 |---|---|---|
 | 2026-12-15 | Senior Salesforce Engineer ID101230 | [Apply](https://www.linkedin.com/jobs/view/4501484759) |
-| 2026-11-19 | Senior Salesforce Developer ID101229 | [Apply](https://www.linkedin.com/jobs/view/4492196067) |
 
 ## AgileEngine - Kochi, Kerala, India
 | Date | Job Title | Link |
@@ -170,7 +151,8 @@
 ## AgileEngine - Pune Division, Maharashtra, India
 | Date | Job Title | Link |
 |---|---|---|
-| 2026-12-15 | Senior Salesforce Engineer ID101230 | [Apply](https://www.linkedin.com/jobs/view/4501492448) |
+| 2026-11-19 | Senior Salesforce Engineer ID101230 | [Apply](https://www.linkedin.com/jobs/view/4492182521) |
+| 2026-11-19 | Senior Salesforce Developer ID101229 | [Apply](https://www.linkedin.com/jobs/view/4492183499) |
 
 ## AgileEngine - Trivandrum, Kerala, India
 | Date | Job Title | Link |
@@ -186,7 +168,7 @@
 ## Agilent Technologies - Hyderabad, Telangana, India
 | Date | Job Title | Link |
 |---|---|---|
-| 2026-12-09 | Salesforce Senior Developer | [Apply](https://www.linkedin.com/jobs/view/4497234558) |
+| 2026-08-12 | Salesforce Technical Lead | [Apply](https://www.linkedin.com/jobs/view/4450642075) |
 
 ## Airtel Digital - Gurugram, Haryana, India
 | Date | Job Title | Link |
@@ -198,6 +180,16 @@
 |---|---|---|
 | 2026-12-08 | Salesforce Lead Developer with Vlocity exp(5-9 Years) | [Apply](https://www.linkedin.com/jobs/view/4497415055) |
 
+## Akamai Technologies - Bengaluru, Karnataka, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-16 | Order Analyst - 8PM to 5AM IST Shift | [Apply](https://www.linkedin.com/jobs/view/4503063477) |
+
+## Alation - Greater Chennai Area
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-19 | Staff Sales Operations Analyst | [Apply](https://www.linkedin.com/jobs/view/4503351342) |
+
 ## Alcon - Bengaluru, Karnataka, India
 | Date | Job Title | Link |
 |---|---|---|
@@ -207,11 +199,6 @@
 | Date | Job Title | Link |
 |---|---|---|
 | 2026-12-03 | Senior ServiceNow Developer | [Apply](https://www.linkedin.com/jobs/view/4498134571) |
-
-## Amazon - Bangalore Rural, Karnataka, India
-| Date | Job Title | Link |
-|---|---|---|
-| 2026-12-09 | Vendor Consultant, Arabic, Vendor Consultant Program | [Apply](https://www.linkedin.com/jobs/view/4499856909) |
 
 ## Amazon - Bengaluru, Karnataka, India
 | Date | Job Title | Link |
@@ -248,7 +235,6 @@
 |---|---|---|
 | 2026-12-14 | System Development Engineer, Salesforce & AWS Developer, Amazon Shipping | [Apply](https://www.linkedin.com/jobs/view/4501962385) |
 | 2026-12-09 | Salesforce Developer and Admin, ISS | [Apply](https://www.linkedin.com/jobs/view/4467997397) |
-| 2026-12-09 | Account Manager I , Amazon Global Selling | [Apply](https://www.linkedin.com/jobs/view/4466423204) |
 
 ## Amazon - Kochi, Kerala, India
 | Date | Job Title | Link |
@@ -263,24 +249,63 @@
 ## Amgen - Hyderabad, Telangana, India
 | Date | Job Title | Link |
 |---|---|---|
-| 2026-12-12 | Specialist IS Engineer - ServiceNow IRM/TPRM | [Apply](https://www.linkedin.com/jobs/view/4485327403) |
-| 2026-10-10 | Senior Associate Software Engineer Salesforce | [Apply](https://www.linkedin.com/jobs/view/4466497728) |
 | 2026-10-09 | Associate Software Engineer, Salesforce | [Apply](https://www.linkedin.com/jobs/view/4465391496) |
 
-## Arrow Electronics - Bengaluru East, Karnataka, India
+## Anaplan - Bengaluru, Karnataka, India
 | Date | Job Title | Link |
 |---|---|---|
-| 2025-11-18 | Salesforce Architect | [Apply](https://www.linkedin.com/jobs/view/4274891989) |
+| 2026-12-10 | Global Renewals Operations Manager | [Apply](https://www.linkedin.com/jobs/view/4484446613) |
+
+## Anaplan - Gurugram, Haryana, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-10 | Global Renewals Operations Manager | [Apply](https://www.linkedin.com/jobs/view/4484446614) |
+
+## Anaplan - Mumbai, Maharashtra, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-10 | Global Renewals Operations Manager | [Apply](https://www.linkedin.com/jobs/view/4484446611) |
+
+## Anko GCC - Bengaluru, Karnataka, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-07 | Solution Architect | [Apply](https://www.linkedin.com/jobs/view/4498401807) |
+
+## Aptiv - Bengaluru East, Karnataka, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-12 | Senior Salesforce Developer | [Apply](https://www.linkedin.com/jobs/view/4431900016) |
+
+## Arm - Bengaluru, Karnataka, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-11-29 | Principal IT Solution Architect | [Apply](https://www.linkedin.com/jobs/view/4460984204) |
 
 ## Artech - Bengaluru, Karnataka, India
 | Date | Job Title | Link |
 |---|---|---|
 | 2026-12-15 | Senior Salesforce Developer | [Apply](https://www.linkedin.com/jobs/view/4501488462) |
 
+## Ascendion - Bengaluru, Karnataka, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-11-27 | Salesforce Core Consultant | [Apply](https://www.linkedin.com/jobs/view/4495099106) |
+
 ## Ascendion - Gurugram, Haryana, India
 | Date | Job Title | Link |
 |---|---|---|
 | 2026-12-18 | Senior Salesforce L3 Support | [Apply](https://www.linkedin.com/jobs/view/4502917389) |
+| 2026-10-24 | QA Engineer – Salesforce CRM | [Apply](https://www.linkedin.com/jobs/view/4482396936) |
+
+## Astek - Kochi, Kerala, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-02 | Data Engineer | [Apply](https://www.linkedin.com/jobs/view/4495168593) |
+
+## Astreya - Coimbatore, Tamil Nadu, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-13 | Salesforce Developer II | [Apply](https://www.linkedin.com/jobs/view/4429850725) |
 
 ## Autodesk - Bengaluru, Karnataka, India
 | Date | Job Title | Link |
@@ -298,7 +323,18 @@
 | 2026-11-23 | Digital SAP Authorization Specialist (m/f/d) | [Apply](https://www.linkedin.com/jobs/view/4491604172) |
 | 2026-11-20 | Salesforce Platform Administrator (m/f/d) | [Apply](https://www.linkedin.com/jobs/view/4491386835) |
 | 2026-11-20 | Junior SAP Authorization Specialist (m/f/d) | [Apply](https://www.linkedin.com/jobs/view/4491384934) |
+| 2026-11-20 | Digital Pricing Expert (m/f/d) | [Apply](https://www.linkedin.com/jobs/view/4491397469) |
 | 2026-07-16 | SAP Consultant FI-AR & FSCM - (m/f/d) | [Apply](https://www.linkedin.com/jobs/view/4437222742) |
+
+## Beyond Key - Indore, Madhya Pradesh, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-11-06 | Salesforce Nonprofit Cloud (NPC) Consultant/Developer | [Apply](https://www.linkedin.com/jobs/view/4488130579) |
+
+## Biotech Healthcare - Ahmedabad, Gujarat, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-09 | SAP Sales Support | [Apply](https://www.linkedin.com/jobs/view/4500234676) |
 
 ## Birlasoft - Noida, Uttar Pradesh, India
 | Date | Job Title | Link |
@@ -348,35 +384,41 @@
 |---|---|---|
 | 2026-08-05 | Senior Sales Executive | [Apply](https://www.linkedin.com/jobs/view/4449654544) |
 
-## Boston Consulting Group (BCG) - Gurgaon, Haryana, India
+## British Safety Council India - Mumbai, Maharashtra, India
 | Date | Job Title | Link |
 |---|---|---|
-| 2026-12-10 | Salesforce, Lead IT Architect, Platinion | [Apply](https://www.linkedin.com/jobs/view/4288959982) |
+| 2026-12-15 | Business Development Specialist | [Apply](https://www.linkedin.com/jobs/view/4460977344) |
 
 ## Bunge - Sahibzada Ajit Singh Nagar, Punjab, India
 | Date | Job Title | Link |
 |---|---|---|
+| 2026-12-11 | SAP Security Lead | [Apply](https://www.linkedin.com/jobs/view/4501338266) |
 | 2026-11-29 | Technical Analyst - Salesforce | [Apply](https://www.linkedin.com/jobs/view/4444449402) |
+
+## CME Group - Bengaluru, Karnataka, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-11-30 | Cyber Defense Monitoring Engineer – Automation & AI | [Apply](https://www.linkedin.com/jobs/view/4472708746) |
 
 ## CYAN360 - India
 | Date | Job Title | Link |
 |---|---|---|
 | 2026-12-14 | Senior Salesforce Sales Cloud Developer | [Apply](https://www.linkedin.com/jobs/view/4496257991) |
 
-## Career Path HR Solution - Hyderabad, Telangana, India
+## Careernet - Bengaluru, Karnataka, India
 | Date | Job Title | Link |
 |---|---|---|
-| 2026-11-28 | VM Ware | [Apply](https://www.linkedin.com/jobs/view/4495392094) |
+| 2026-12-08 | Project Manager - Salesforce | [Apply](https://www.linkedin.com/jobs/view/4496869522) |
+
+## Carelon Global Solutions India - Bengaluru South, Karnataka, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-16 | AWS Cloud - Tech Lead - BF - 26000 - 27344 - JR214968 | [Apply](https://www.linkedin.com/jobs/view/4503072549) |
 
 ## Cargill - Bengaluru, Karnataka, India
 | Date | Job Title | Link |
 |---|---|---|
 | 2026-12-17 | Application Developer - Salesforce | [Apply](https://www.linkedin.com/jobs/view/4468924054) |
-
-## Celonis - Greater Bengaluru Area
-| Date | Job Title | Link |
-|---|---|---|
-| 2026-12-09 | Lead Solutions Architect | [Apply](https://www.linkedin.com/jobs/view/4481881464) |
 
 ## Cencora - Pune Division, Maharashtra, India
 | Date | Job Title | Link |
@@ -384,20 +426,25 @@
 | 2026-10-13 | Salesforce Developer | [Apply](https://www.linkedin.com/jobs/view/4468916073) |
 | 2026-08-19 | Senior Engineer, Systems Engineering | [Apply](https://www.linkedin.com/jobs/view/4446247768) |
 
-## Civica - Vadodara, Gujarat, India
+## Chargebee - Bangalore Urban, Karnataka, India
 | Date | Job Title | Link |
 |---|---|---|
-| 2026-11-27 | Salesforce Lead Engineer | [Apply](https://www.linkedin.com/jobs/view/4495576989) |
+| 2026-12-03 | Senior Salesforce Technology Architect | [Apply](https://www.linkedin.com/jobs/view/4497108992) |
+
+## Chubb Fire & Security - Bengaluru, Karnataka, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-19 | Consultant | [Apply](https://www.linkedin.com/jobs/view/4503368533) |
+
+## Cisco - Greater Chennai Area
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-17 | Inside Account Executive | [Apply](https://www.linkedin.com/jobs/view/4487244893) |
 
 ## ClassPass - India
 | Date | Job Title | Link |
 |---|---|---|
 | 2026-12-17 | Business Development Executive | [Apply](https://www.linkedin.com/jobs/view/4503738853) |
-
-## Clean Harbors - Hyderabad, Telangana, India
-| Date | Job Title | Link |
-|---|---|---|
-| 2026-11-16 | Director - Oracle CX Sales Cloud | [Apply](https://www.linkedin.com/jobs/view/4457306857) |
 
 ## Clearwater Analytics - Noida, Uttar Pradesh, India
 | Date | Job Title | Link |
@@ -412,7 +459,7 @@
 ## Cloud Peritus - Hyderabad, Telangana, India
 | Date | Job Title | Link |
 |---|---|---|
-| 2026-12-11 | Salesforce CPQ Developer | [Apply](https://www.linkedin.com/jobs/view/4500150959) |
+| 2026-12-16 | Technical Lead | [Apply](https://www.linkedin.com/jobs/view/4501897912) |
 
 ## CloudLabs Inc - India
 | Date | Job Title | Link |
@@ -424,10 +471,10 @@
 |---|---|---|
 | 2026-12-14 | Sales Manager (Cochlear Implants) - East (Kolkata) | [Apply](https://www.linkedin.com/jobs/view/4501955103) |
 
-## Coforge - Gautam Buddha Nagar, Uttar Pradesh, India
+## Coforge - Noida, Uttar Pradesh, India
 | Date | Job Title | Link |
 |---|---|---|
-| 2026-12-10 | Salesforce Consultant | [Apply](https://www.linkedin.com/jobs/view/4498367566) |
+| 2026-12-15 | Snowflake Data Engineer Lead | [Apply](https://www.linkedin.com/jobs/view/4500392166) |
 
 ## Cognex Corporation - Noida, Uttar Pradesh, India
 | Date | Job Title | Link |
@@ -444,6 +491,11 @@
 |---|---|---|
 | 2026-12-03 | Business Specialist/ Sr. Business Specialist | [Apply](https://www.linkedin.com/jobs/view/4497316301) |
 
+## Conga - Greater Ahmedabad Area
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-16 | Associate Consultant, Technical Support | [Apply](https://www.linkedin.com/jobs/view/4494384538) |
+
 ## Consumer Tech - Hojai, Assam, India
 | Date | Job Title | Link |
 |---|---|---|
@@ -454,10 +506,20 @@
 |---|---|---|
 | 2026-12-02 | Salesforce Administrator | [Apply](https://www.linkedin.com/jobs/view/4486408466) |
 
+## CrowdStrike - Pune City, Maharashtra, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-14 | Sr. Salesforce Developer | [Apply](https://www.linkedin.com/jobs/view/4499942447) |
+
 ## Cushman & Wakefield - Gurugram, Haryana, India
 | Date | Job Title | Link |
 |---|---|---|
 | 2026-12-08 | Salesforce Data & Reporting Analyst | [Apply](https://www.linkedin.com/jobs/view/4499827989) |
+
+## Cyara - Hyderabad, Telangana, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-16 | Sr. Revenue Operations BI Analyst | [Apply](https://www.linkedin.com/jobs/view/4490588428) |
 
 ## Cynet Security - Mumbai Metropolitan Region
 | Date | Job Title | Link |
@@ -474,38 +536,55 @@
 | Date | Job Title | Link |
 |---|---|---|
 | 2026-11-13 | Salesforce Developer – Sales & Service Cloud | [Apply](https://www.linkedin.com/jobs/view/4490753127) |
+| 2026-11-13 | Salesforce Functional Consultant - Revenue Cloud (CPQ) / Sales & Service Cloud | [Apply](https://www.linkedin.com/jobs/view/4490741561) |
+| 2025-08-15 | Sales Development Representative | [Apply](https://www.linkedin.com/jobs/view/4286664123) |
 
 ## DataBeat.io Media - Hyderabad, Telangana, India
 | Date | Job Title | Link |
 |---|---|---|
-| 2026-11-13 | Salesforce Developer – Sales & Service Cloud | [Apply](https://www.linkedin.com/jobs/view/4490756096) |
+| 2026-04-23 | Sales Development Representative | [Apply](https://www.linkedin.com/jobs/view/4405498442) |
+
+## Databricks - Bengaluru, Karnataka, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-12 | Solutions Architect | [Apply](https://www.linkedin.com/jobs/view/4465985779) |
+
+## Databricks - Mumbai Metropolitan Region
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-11 | Solutions Architect - Core FSI | [Apply](https://www.linkedin.com/jobs/view/4448022373) |
 
 ## DeepHealth - India
 | Date | Job Title | Link |
 |---|---|---|
 | 2026-11-19 | Senior Salesforce Architect | [Apply](https://www.linkedin.com/jobs/view/4502227573) |
 
+## Deloitte - Bangalore Urban, Karnataka, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-07 | Salesforce Developer | [Apply](https://www.linkedin.com/jobs/view/4496429384) |
+
 ## Deloitte - Bengaluru, Karnataka, India
 | Date | Job Title | Link |
 |---|---|---|
-| 2026-12-18 | Salesforce RCA Architect-Lead Business Transformation Architect-Sales & Services-Customer | [Apply](https://www.linkedin.com/jobs/view/4495019412) |
+| 2026-12-18 | Salesforce RCA Architect-Lead Business Transformation Architect-Sales & Services-Customer | [Apply](https://www.linkedin.com/jobs/view/4495002972) |
 
 ## Deloitte - Chennai, Tamil Nadu, India
 | Date | Job Title | Link |
 |---|---|---|
-| 2026-12-18 | Salesforce RCA Architect-Lead Business Transformation Architect-Sales & Services-Customer | [Apply](https://www.linkedin.com/jobs/view/4495011676) |
+| 2026-12-18 | Salesforce RCA Architect-Lead Business Transformation Architect-Sales & Services-Customer | [Apply](https://www.linkedin.com/jobs/view/4495003975) |
 
 ## Deloitte - Hyderabad, Telangana, India
 | Date | Job Title | Link |
 |---|---|---|
 | 2026-12-18 | Salesforce RCA Architect-Lead Business Transformation Architect-Sales & Services-Customer | [Apply](https://www.linkedin.com/jobs/view/4495025070) |
+| 2026-12-18 | Associate(Salesforce Analyst), Client Experience Center-Hyderabad - Hyderabad | [Apply](https://www.linkedin.com/jobs/view/4495080141) |
+| 2026-12-10 | Digital Enablement - Services Specialist, Integration and Development (Salesforce) - Hyderabad | [Apply](https://www.linkedin.com/jobs/view/4498724433) |
 
 ## Deloitte - Pune Division, Maharashtra, India
 | Date | Job Title | Link |
 |---|---|---|
-| 2026-12-18 | Salesforce RCA Architect-Lead Business Transformation Architect-Sales & Services-Customer | [Apply](https://www.linkedin.com/jobs/view/4495008847) |
 | 2026-12-10 | ServiceNow SecOps VR - Manager | [Apply](https://www.linkedin.com/jobs/view/4498733366) |
-| 2026-12-08 | ServiceNow Portal Consultant | [Apply](https://www.linkedin.com/jobs/view/4497488832) |
 
 ## Delta Technology Hub - Bengaluru, Karnataka, India
 | Date | Job Title | Link |
@@ -532,6 +611,11 @@
 |---|---|---|
 | 2026-08-13 | Senior Salesforce Developer | [Apply](https://www.linkedin.com/jobs/view/4452768617) |
 
+## Dolby Laboratories - Bengaluru, Karnataka, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-06 | Lead Business System Analyst: E-Comm and Enterprise Applications | [Apply](https://www.linkedin.com/jobs/view/4437849362) |
+
 ## DuPont - Greater Hyderabad Area
 | Date | Job Title | Link |
 |---|---|---|
@@ -545,12 +629,15 @@
 ## EPAM Systems - Bengaluru, Karnataka, India
 | Date | Job Title | Link |
 |---|---|---|
-| 2026-12-09 | Lead / Senior Software Engineer - Salesforce FSL | [Apply](https://www.linkedin.com/jobs/view/4499342340) |
+| 2026-09-03 | Lead Software Engineer - Salesforce Primary Cloud | [Apply](https://www.linkedin.com/jobs/view/4461915554) |
+| 2026-09-03 | Lead Snowflake Data Engineer | [Apply](https://www.linkedin.com/jobs/view/4461698754) |
+| 2026-09-01 | Senior Solution Architect - Salesforce | [Apply](https://www.linkedin.com/jobs/view/4460219260) |
 
 ## EPAM Systems - Chennai, Tamil Nadu, India
 | Date | Job Title | Link |
 |---|---|---|
 | 2026-09-03 | Lead Software Engineer - Salesforce Primary Cloud | [Apply](https://www.linkedin.com/jobs/view/4461912710) |
+| 2026-09-03 | Senior Software Engineer - Salesforce Primary Cloud | [Apply](https://www.linkedin.com/jobs/view/4461916537) |
 | 2026-09-01 | Senior Solution Architect - Salesforce | [Apply](https://www.linkedin.com/jobs/view/4460227119) |
 
 ## EPAM Systems - Coimbatore, Tamil Nadu, India
@@ -568,7 +655,9 @@
 ## EPAM Systems - Hyderabad, Telangana, India
 | Date | Job Title | Link |
 |---|---|---|
-| 2026-12-09 | Lead / Senior Software Engineer - Salesforce FSL | [Apply](https://www.linkedin.com/jobs/view/4499345226) |
+| 2026-09-03 | Lead Software Engineer - Salesforce Primary Cloud | [Apply](https://www.linkedin.com/jobs/view/4461920370) |
+| 2026-09-03 | Lead Snowflake Data Engineer | [Apply](https://www.linkedin.com/jobs/view/4461900804) |
+| 2026-09-01 | Senior Solution Architect - Salesforce | [Apply](https://www.linkedin.com/jobs/view/4460215284) |
 
 ## EPAM Systems - Jaipur, Rajasthan, India
 | Date | Job Title | Link |
@@ -583,6 +672,12 @@
 | Date | Job Title | Link |
 |---|---|---|
 | 2026-09-03 | Lead Software Engineer - Salesforce Primary Cloud | [Apply](https://www.linkedin.com/jobs/view/4461696958) |
+| 2026-09-01 | Senior Solution Architect - Salesforce | [Apply](https://www.linkedin.com/jobs/view/4460221243) |
+
+## ESP Global Services - Pune Division, Maharashtra, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-05-14 | Senior ServiceNow Technical Consultant | [Apply](https://www.linkedin.com/jobs/view/4411157937) |
 
 ## EY - Bengaluru, Karnataka, India
 | Date | Job Title | Link |
@@ -594,17 +689,12 @@
 ## EY - Delhi, India
 | Date | Job Title | Link |
 |---|---|---|
-| 2026-12-17 | Senior Consultant - Tech Consulting - National - CNS - TC - Digital Engineering - New Delhi | [Apply](https://www.linkedin.com/jobs/view/4493820115) |
+| 2026-12-16 | Manager - Tech Consulting - National - CNS - TC - Cyber Security - New Delhi | [Apply](https://www.linkedin.com/jobs/view/4501109783) |
 
 ## EY - Gurugram, Haryana, India
 | Date | Job Title | Link |
 |---|---|---|
 | 2026-12-10 | Monitoring- Response and AIOps Observability Specialist | [Apply](https://www.linkedin.com/jobs/view/4498389175) |
-
-## EY - Hyderabad, Telangana, India
-| Date | Job Title | Link |
-|---|---|---|
-| 2026-12-10 | Customer tech-Salesforce-IT Manager | [Apply](https://www.linkedin.com/jobs/view/4500691903) |
 
 ## Ecolab - Bengaluru East, Karnataka, India
 | Date | Job Title | Link |
@@ -617,21 +707,22 @@
 | 2026-12-11 | Senior Developer, Salesforce | [Apply](https://www.linkedin.com/jobs/view/4491644436) |
 | 2026-12-07 | Associate Analyst, Business Systems, Salesforce L2 Support | [Apply](https://www.linkedin.com/jobs/view/4496456664) |
 
+## Elastic - Bengaluru, Karnataka, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-07 | Associate, Marketing Operations | [Apply](https://www.linkedin.com/jobs/view/4499454098) |
+
 ## Elastic - India
 | Date | Job Title | Link |
 |---|---|---|
 | 2026-12-16 | Manager, Salesforce Revenue Cloud | [Apply](https://www.linkedin.com/jobs/view/4494422816) |
 
-## Emeritus - Mumbai, Maharashtra, India
-| Date | Job Title | Link |
-|---|---|---|
-| 2026-11-05 | Salesforce Developer | [Apply](https://www.linkedin.com/jobs/view/4488021050) |
-
 ## Emerson - Chandigarh, Chandigarh, India
 | Date | Job Title | Link |
 |---|---|---|
 | 2026-12-16 | Principal Salesforce Architect | [Apply](https://www.linkedin.com/jobs/view/4503230653) |
-| 2026-12-15 | Technical Architect Salesforce | [Apply](https://www.linkedin.com/jobs/view/4502648606) |
+| 2026-12-15 | Technical Architect Salesforce | [Apply](https://www.linkedin.com/jobs/view/4502654506) |
+| 2026-12-15 | Lead Analyst Quality Assurance | [Apply](https://www.linkedin.com/jobs/view/4502656420) |
 | 2026-12-13 | Salesforce CRM Administrator | [Apply](https://www.linkedin.com/jobs/view/4477661844) |
 | 2026-12-10 | Senior Analyst Salesforce Data Steward | [Apply](https://www.linkedin.com/jobs/view/4484052527) |
 | 2026-12-10 | Lead Engineer Salesforce AI Agentforce | [Apply](https://www.linkedin.com/jobs/view/4484045981) |
@@ -651,30 +742,46 @@
 |---|---|---|
 | 2026-12-09 | Lead Platform Engineer | [Apply](https://www.linkedin.com/jobs/view/4474251742) |
 
+## Equifax - Pune/Pimpri-Chinchwad Area
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-14 | Technical Delivery Consultant Product Owner | [Apply](https://www.linkedin.com/jobs/view/4501270290) |
+
+## Everpure - Bengaluru, Karnataka, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-10 | Staff Security Operations Engineer | [Apply](https://www.linkedin.com/jobs/view/4466871029) |
+
 ## Evora Group - Bengaluru, Karnataka, India
 | Date | Job Title | Link |
 |---|---|---|
 | 2026-08-25 | ServiceNow Senior Implementation Lead - FSM/CSM | [Apply](https://www.linkedin.com/jobs/view/4456581385) |
-| 2026-06-17 | ServiceNow Developer - FSM/CSM | [Apply](https://www.linkedin.com/jobs/view/4427352366) |
-| 2026-01-29 | ServiceNow Senior Lead/Architect | [Apply](https://www.linkedin.com/jobs/view/4356564094) |
-
-## Execo - Noida, Uttar Pradesh, India
-| Date | Job Title | Link |
-|---|---|---|
-| 2026-11-24 | Salesforce Architect | [Apply](https://www.linkedin.com/jobs/view/4494312542) |
 
 ## F5 - Hyderabad, Telangana, India
 | Date | Job Title | Link |
 |---|---|---|
 | 2026-12-10 | Senior Software Engineer, Salesforce & AI | [Apply](https://www.linkedin.com/jobs/view/4491376520) |
-| 2026-12-09 | Software Development Engineer III - Salesforce | [Apply](https://www.linkedin.com/jobs/view/4455260634) |
-| 2026-12-06 | Software Development Engineer - III | [Apply](https://www.linkedin.com/jobs/view/4498941281) |
 | 2026-12-04 | Engineering Manager, Salesforce & Oracle CPQ | [Apply](https://www.linkedin.com/jobs/view/4482181688) |
 
-## Fictiv - Greater Bengaluru Area
+## Fictiv - Pune/Pimpri-Chinchwad Area
 | Date | Job Title | Link |
 |---|---|---|
-| 2026-12-04 | Associate Salesforce Systems Administrator - US Shift | [Apply](https://www.linkedin.com/jobs/view/4482461923) |
+| 2026-12-04 | Senior Software Engineer- Salesforce | [Apply](https://www.linkedin.com/jobs/view/4428898971) |
+
+## Findem - Bengaluru, Karnataka, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-16 | GTM Systems Manager (US Shift – PST) | [Apply](https://www.linkedin.com/jobs/view/4503007330) |
+
+## Fint Solutions - Hyderabad, Telangana, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-08 | Snowflake Developer | [Apply](https://www.linkedin.com/jobs/view/4498682409) |
+
+## Firstsource - Hyderabad, Telangana, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-11-23 | Salesforce Administrator & Agentforce Developer | [Apply](https://www.linkedin.com/jobs/view/4493775911) |
 
 ## Five9 - Greater Bengaluru Area
 | Date | Job Title | Link |
@@ -689,12 +796,12 @@
 ## Flexiple - Chennai, Tamil Nadu, India
 | Date | Job Title | Link |
 |---|---|---|
-| 2026-12-18 | Salesforce Developer | [Apply](https://www.linkedin.com/jobs/view/4503969483) |
+| 2026-12-19 | Salesforce Developer | [Apply](https://www.linkedin.com/jobs/view/4504347242) |
 
 ## Flexiple - Mumbai, Maharashtra, India
 | Date | Job Title | Link |
 |---|---|---|
-| 2026-12-18 | Salesforce Senior Developer | [Apply](https://www.linkedin.com/jobs/view/4504126122) |
+| 2026-12-19 | Salesforce Senior Developer | [Apply](https://www.linkedin.com/jobs/view/4504367211) |
 
 ## Ford Motor Company - Chennai, Tamil Nadu, India
 | Date | Job Title | Link |
@@ -712,22 +819,11 @@
 | Date | Job Title | Link |
 |---|---|---|
 | 2026-12-08 | Vice President of Solutions and Delivery-Salesforce | [Apply](https://www.linkedin.com/jobs/view/4477521401) |
-| 2026-11-25 | Oracle CPQ Cloud Architect | [Apply](https://www.linkedin.com/jobs/view/4494786471) |
-
-## FyerX Global Private Limited - Coimbatore, Tamil Nadu, India
-| Date | Job Title | Link |
-|---|---|---|
-| 2026-12-12 | ServiceNow Developer – ITSM / CSM / FSM | [Apply](https://www.linkedin.com/jobs/view/4500910943) |
 
 ## FyerX Global Private Limited - Hyderabad, Telangana, India
 | Date | Job Title | Link |
 |---|---|---|
 | 2026-12-08 | Senior Salesforce Developer – Vlocity / OmniStudio | [Apply](https://www.linkedin.com/jobs/view/4499363063) |
-
-## G2 - Bengaluru, Karnataka, India
-| Date | Job Title | Link |
-|---|---|---|
-| 2026-12-10 | Sr. Salesforce Engineer | [Apply](https://www.linkedin.com/jobs/view/4468608040) |
 
 ## GLOBELANCE - Eastern Suburbs, Maharashtra, India
 | Date | Job Title | Link |
@@ -742,7 +838,7 @@
 ## GLOBELANCE - Mumbai Metropolitan Region
 | Date | Job Title | Link |
 |---|---|---|
-| 2026-12-18 | Salesforce Admin PD1/Administrator Certification | [Apply](https://www.linkedin.com/jobs/view/4502999154) |
+| 2026-12-18 | Salesforce Admin PD1/Administrator Certification | [Apply](https://www.linkedin.com/jobs/view/4502999155) |
 
 ## GLOBELANCE - Navi Mumbai, Maharashtra, India
 | Date | Job Title | Link |
@@ -759,10 +855,10 @@
 |---|---|---|
 | 2026-12-02 | Senior Salesforce Developer | [Apply](https://www.linkedin.com/jobs/view/4495432214) |
 
-## GlobalFoundries - Bengaluru, Karnataka, India
+## Google Operations Center - Greater Hyderabad Area
 | Date | Job Title | Link |
 |---|---|---|
-| 2026-12-15 | Senior ServiceNow developer | [Apply](https://www.linkedin.com/jobs/view/4498417277) |
+| 2026-12-01 | Developer Lead - TOMO - Tech Admin & Development | [Apply](https://www.linkedin.com/jobs/view/4463261318) |
 
 ## Gravity Infosolutions, Inc. - India
 | Date | Job Title | Link |
@@ -785,6 +881,16 @@
 |---|---|---|
 | 2026-12-18 | Software Engineer - UI SFCC (Digital Commerce) | [Apply](https://www.linkedin.com/jobs/view/4477074575) |
 
+## HCLSoftware - Bengaluru, Karnataka, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-11-11 | HCL DRYiCE Product _Sr. ServiceNow Developer (ITOM & CMDB) | [Apply](https://www.linkedin.com/jobs/view/4489915829) |
+
+## HCLTech - Lucknow, Uttar Pradesh, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-19 | ServiceNow HAM Pro Developer | [Apply](https://www.linkedin.com/jobs/view/4502593441) |
+
 ## HID - Chennai, Tamil Nadu, India
 | Date | Job Title | Link |
 |---|---|---|
@@ -800,26 +906,27 @@
 |---|---|---|
 | 2026-12-17 | Salesforce (SFDC) Analyst | [Apply](https://www.linkedin.com/jobs/view/4503427930) |
 
-## HMH - Pune/Pimpri-Chinchwad Area
+## HackerOne - Pune Division, Maharashtra, India
 | Date | Job Title | Link |
 |---|---|---|
-| 2026-12-10 | Salesforce Spec | [Apply](https://www.linkedin.com/jobs/view/4500827827) |
+| 2026-12-03 | Senior Applications Engineer, GTM Systems | [Apply](https://www.linkedin.com/jobs/view/4480783997) |
 
 ## Heptarc Talent Acquisition - Bengaluru, Karnataka, India
 | Date | Job Title | Link |
 |---|---|---|
+| 2026-07-09 | Salesforce Developer- Sales Cloud | [Apply](https://www.linkedin.com/jobs/view/4438599777) |
 | 2026-02-23 | Sr. Salesforce Developer- Service Cloud | [Apply](https://www.linkedin.com/jobs/view/4376553721) |
+| 2026-02-04 | Salesforce Developer- Revenue Cloud | [Apply](https://www.linkedin.com/jobs/view/4369270979) |
 | 2026-01-27 | Salesforce Developer- LWC | [Apply](https://www.linkedin.com/jobs/view/4366319377) |
 | 2025-12-09 | Salesforce Vlocity Developer | [Apply](https://www.linkedin.com/jobs/view/4342698783) |
 | 2025-12-08 | FSL Architect | [Apply](https://www.linkedin.com/jobs/view/4342585824) |
 | 2025-12-05 | Salesforce Developer – Revenue Cloud | [Apply](https://www.linkedin.com/jobs/view/4342482132) |
-| 2025-12-05 | Tech Lead- Salesforce | [Apply](https://www.linkedin.com/jobs/view/4342471899) |
 | 2025-12-05 | Salesforce Platform Developer | [Apply](https://www.linkedin.com/jobs/view/4342312730) |
+| 2025-12-05 | Tech Lead- Salesforce | [Apply](https://www.linkedin.com/jobs/view/4342471899) |
 
 ## Herbalife International India Pvt. Ltd. - Bengaluru, Karnataka, India
 | Date | Job Title | Link |
 |---|---|---|
-| 2026-11-02 | Principal I, Oracle Fusion Cloud Developer | [Apply](https://www.linkedin.com/jobs/view/4486132768) |
 | 2026-09-17 | Principal II, Application Development | [Apply](https://www.linkedin.com/jobs/view/4468634539) |
 
 ## Hitachi Digital - New Delhi, Delhi, India
@@ -831,11 +938,12 @@
 | Date | Job Title | Link |
 |---|---|---|
 | 2026-11-12 | Salesforce Technical Architect | [Apply](https://www.linkedin.com/jobs/view/4490078657) |
+| 2026-10-23 | Data Architect- Salesforce/Informatica | [Apply](https://www.linkedin.com/jobs/view/4482834921) |
 
 ## IBM - Bengaluru, Karnataka, India
 | Date | Job Title | Link |
 |---|---|---|
-| 2026-12-17 | Application Architect-Salesforce | [Apply](https://www.linkedin.com/jobs/view/4468901195) |
+| 2026-12-19 | Application Architect-Salesforce | [Apply](https://www.linkedin.com/jobs/view/4494228830) |
 | 2026-12-16 | Application Developer-Salesforce | [Apply](https://www.linkedin.com/jobs/view/4501191512) |
 
 ## IBM - Pune Division, Maharashtra, India
@@ -843,15 +951,10 @@
 |---|---|---|
 | 2026-12-15 | Package Specialist-Salesforce Platform Services | [Apply](https://www.linkedin.com/jobs/view/4493024860) |
 
-## IFF - Greater Chennai Area
+## IDEMIA - Noida, Uttar Pradesh, India
 | Date | Job Title | Link |
 |---|---|---|
-| 2026-12-08 | Salesforce Solutions Manager | [Apply](https://www.linkedin.com/jobs/view/4483513694) |
-
-## IKEA - Bangalore Urban, Karnataka, India
-| Date | Job Title | Link |
-|---|---|---|
-| 2026-11-25 | Product Owner - Success Factor Compensation/Variable pay | [Apply](https://www.linkedin.com/jobs/view/4494495461) |
+| 2026-12-09 | Salesforce Developer | [Apply](https://www.linkedin.com/jobs/view/4500258112) |
 
 ## INRY - Chennai, Tamil Nadu, India
 | Date | Job Title | Link |
@@ -863,11 +966,12 @@
 | Date | Job Title | Link |
 |---|---|---|
 | 2026-12-18 | Senior ServiceNow Technical Consultant | [Apply](https://www.linkedin.com/jobs/view/4504105691) |
+| 2026-12-18 | ServiceNow Technical Lead | [Apply](https://www.linkedin.com/jobs/view/4504116226) |
 
-## Illumina - Greater Bengaluru Area
+## ITC Infotech - Bengaluru, Karnataka, India
 | Date | Job Title | Link |
 |---|---|---|
-| 2026-11-27 | Staff Software Engineer (Salesforce) | [Apply](https://www.linkedin.com/jobs/view/4488139395) |
+| 2026-11-27 | Salesforce Einstein Architect | [Apply](https://www.linkedin.com/jobs/view/4495093048) |
 
 ## InMobi Advertising - Bengaluru, Karnataka, India
 | Date | Job Title | Link |
@@ -889,6 +993,12 @@
 |---|---|---|
 | 2026-12-05 | Salesforce Testing Consultant | [Apply](https://www.linkedin.com/jobs/view/4472551802) |
 | 2026-12-03 | SAP SF ECP Functional Lead | [Apply](https://www.linkedin.com/jobs/view/4472313102) |
+
+## InspireXT - Pune Division, Maharashtra, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-11-30 | Salesforce Senior Developer | [Apply](https://www.linkedin.com/jobs/view/4496617192) |
+| 2026-11-19 | Salesforce Solution Architect | [Apply](https://www.linkedin.com/jobs/view/4500970753) |
 
 ## Intellect Design Arena Ltd - Chennai, Tamil Nadu, India
 | Date | Job Title | Link |
@@ -918,8 +1028,7 @@
 ## Jade Global - Hyderabad, Telangana, India
 | Date | Job Title | Link |
 |---|---|---|
-| 2025-12-18 | Sr. Salesforce Developer | [Apply](https://www.linkedin.com/jobs/view/4344636531) |
-| 2025-11-04 | Sr ServiceNow Developer ITSM & CSM and Custom Development | [Apply](https://www.linkedin.com/jobs/view/4333978110) |
+| 2025-08-06 | Salesforce CPQ Developers | [Apply](https://www.linkedin.com/jobs/view/4280909789) |
 
 ## Jade Global - Jaipur, Rajasthan, India
 | Date | Job Title | Link |
@@ -930,27 +1039,18 @@
 | Date | Job Title | Link |
 |---|---|---|
 | 2025-11-04 | Sr ServiceNow Developer ITSM & CSM and Custom Development | [Apply](https://www.linkedin.com/jobs/view/4334038088) |
+| 2025-08-06 | Salesforce CPQ Developers | [Apply](https://www.linkedin.com/jobs/view/4280916274) |
 
 ## Jade Global - Pune Division, Maharashtra, India
 | Date | Job Title | Link |
 |---|---|---|
-| 2026-09-01 | Salesforce Integration Architect | [Apply](https://www.linkedin.com/jobs/view/4461705712) |
 | 2026-08-31 | Lead ServiceNow Developer | [Apply](https://www.linkedin.com/jobs/view/4461083538) |
-| 2026-08-27 | Senior Software Engineer – Amazon Connect & Salesforce Voice | [Apply](https://www.linkedin.com/jobs/view/4459683810) |
 | 2026-08-25 | Senior Salesforce Developer | [Apply](https://www.linkedin.com/jobs/view/4458734270) |
-| 2026-08-25 | Salesforce Experience Cloud – Tech Lead | [Apply](https://www.linkedin.com/jobs/view/4458732276) |
-| 2026-08-25 | Salesforce Technical Architect | [Apply](https://www.linkedin.com/jobs/view/4458745195) |
+| 2026-06-17 | Salesforce ARM_Agentforce Developer | [Apply](https://www.linkedin.com/jobs/view/4429906699) |
 | 2026-05-15 | ServiceNow Developer | [Apply](https://www.linkedin.com/jobs/view/4415337978) |
-| 2025-12-19 | Senior SFDC developers | [Apply](https://www.linkedin.com/jobs/view/4345481542) |
-| 2025-12-18 | Sr. Salesforce Developer | [Apply](https://www.linkedin.com/jobs/view/4344586908) |
 | 2025-12-11 | Senior ServiceNow Developer | [Apply](https://www.linkedin.com/jobs/view/4343254498) |
 | 2025-11-04 | Sr ServiceNow Developer ITSM & CSM and Custom Development | [Apply](https://www.linkedin.com/jobs/view/4333968203) |
 | 2025-08-06 | Salesforce CPQ Developers | [Apply](https://www.linkedin.com/jobs/view/4280911519) |
-
-## Jamf - India
-| Date | Job Title | Link |
-|---|---|---|
-| 2026-12-15 | Senior Enterprise Account Executive \| New Logo \| Chennai/Hyderabad | [Apply](https://www.linkedin.com/jobs/view/4494120784) |
 
 ## Jefferies - Pune Division, Maharashtra, India
 | Date | Job Title | Link |
@@ -969,15 +1069,9 @@
 | 2026-12-17 | Senior Salesforce Developer | [Apply](https://www.linkedin.com/jobs/view/4501649034) |
 | 2026-12-16 | Senior Salesforce Architect | [Apply](https://www.linkedin.com/jobs/view/4501853904) |
 
-## Johnson Controls - Pune/Pimpri-Chinchwad Area
-| Date | Job Title | Link |
-|---|---|---|
-| 2026-12-16 | Service Now Jr Admin | [Apply](https://www.linkedin.com/jobs/view/4501127090) |
-
 ## Jonas Software - India
 | Date | Job Title | Link |
 |---|---|---|
-| 2026-12-07 | Senior Salesforce Administrator | [Apply](https://www.linkedin.com/jobs/view/4499267592) |
 | 2026-12-07 | Salesforce Administrator | [Apply](https://www.linkedin.com/jobs/view/4499272467) |
 
 ## JumpCloud - Bengaluru East, Karnataka, India
@@ -1006,20 +1100,30 @@
 |---|---|---|
 | 2026-11-30 | Senior Software Engineer (Salesforce) | [Apply](https://www.linkedin.com/jobs/view/4409040524) |
 
+## Konrad - Gurgaon, Haryana, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-02 | Salesforce Loyalty Developer | [Apply](https://www.linkedin.com/jobs/view/4494825999) |
+
 ## Kotak Life - Mumbai, Maharashtra, India
 | Date | Job Title | Link |
 |---|---|---|
 | 2026-12-07 | Application Support Manager | [Apply](https://www.linkedin.com/jobs/view/4499224300) |
 
-## Kotak Mahindra Bank - Mumbai, Maharashtra, India
+## Kroll - Mumbai Metropolitan Region
 | Date | Job Title | Link |
 |---|---|---|
-| 2026-11-24 | VMWARE OPERATIONS LEAD | [Apply](https://www.linkedin.com/jobs/view/4494122417) |
+| 2026-12-01 | Senior Manager, Enterprise Application Owner (Smartsheet) | [Apply](https://www.linkedin.com/jobs/view/4487478516) |
 
 ## LPL Financial Global Capability Center - Greater Hyderabad Area
 | Date | Job Title | Link |
 |---|---|---|
 | 2026-12-10 | Salesforce Engineer II | [Apply](https://www.linkedin.com/jobs/view/4484923957) |
+
+## LSEG - Bengaluru, Karnataka, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-18 | Senior Software Engineer (Snowflake & dbt) | [Apply](https://www.linkedin.com/jobs/view/4502979204) |
 
 ## LSEG - Hyderabad, Telangana, India
 | Date | Job Title | Link |
@@ -1035,6 +1139,12 @@
 | Date | Job Title | Link |
 |---|---|---|
 | 2026-12-04 | Sr. SOC Engineer (L3) | [Apply](https://www.linkedin.com/jobs/view/4492043474) |
+| 2026-12-04 | SOC Engineer (L2) | [Apply](https://www.linkedin.com/jobs/view/4492044492) |
+
+## Letitbex AI - Bengaluru, Karnataka, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-07 | Sr. Salesforce QA Automation Engineer | [Apply](https://www.linkedin.com/jobs/view/4498460631) |
 
 ## LinkedIn - Bengaluru, Karnataka, India
 | Date | Job Title | Link |
@@ -1048,6 +1158,11 @@
 | 2026-12-10 | Senior Salesforce Developer | [Apply](https://www.linkedin.com/jobs/view/4500892058) |
 | 2026-12-04 | Manager, Salesforce Engineering | [Apply](https://www.linkedin.com/jobs/view/4498513625) |
 
+## LogicMonitor - Pune Division, Maharashtra, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-12 | Sr. Project Manager - Revenue Operations | [Apply](https://www.linkedin.com/jobs/view/4448092297) |
+
 ## Lutron Electronics - Greater Delhi Area
 | Date | Job Title | Link |
 |---|---|---|
@@ -1058,32 +1173,38 @@
 |---|---|---|
 | 2026-11-25 | Junior Salesforce Administrator | [Apply](https://www.linkedin.com/jobs/view/4494786888) |
 
+## MTX Group - Hyderabad, Telangana, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-11 | Pre-Sales Consultant | [Apply](https://www.linkedin.com/jobs/view/4500149025) |
+
 ## MUFG - Pune/Pimpri-Chinchwad Area
 | Date | Job Title | Link |
 |---|---|---|
 | 2026-10-15 | ServiceNow Senior Analyst -Developer | [Apply](https://www.linkedin.com/jobs/view/4479575710) |
 
+## Macquarie Group - Hyderabad, Telangana, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-15 | Executive \| Salesforce Developer | [Apply](https://www.linkedin.com/jobs/view/4500366907) |
+
+## Mastek - Chennai, Tamil Nadu, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-18 | Snowflake Data Lead Engineer - Data governance, Horizon catalog | [Apply](https://www.linkedin.com/jobs/view/4502099123) |
+
 ## Mastercam - Pune City, Maharashtra, India
 | Date | Job Title | Link |
 |---|---|---|
+| 2026-12-14 | Software Engineer | [Apply](https://www.linkedin.com/jobs/view/4500338503) |
 | 2026-12-14 | Salesforce Administrator | [Apply](https://www.linkedin.com/jobs/view/4500330778) |
-
-## MaxVal Group, Inc. - Bengaluru, Karnataka, India
-| Date | Job Title | Link |
-|---|---|---|
-| 2026-12-08 | Salesforce Developer | [Apply](https://www.linkedin.com/jobs/view/4499811833) |
 
 ## Meltwater - Hyderabad, Telangana, India
 | Date | Job Title | Link |
 |---|---|---|
+| 2026-12-16 | Staff Enterprise Integrations Analyst | [Apply](https://www.linkedin.com/jobs/view/4502174326) |
 | 2026-12-16 | Enterprise Integrations Analyst | [Apply](https://www.linkedin.com/jobs/view/4502164720) |
-| 2026-12-16 | Sr Enterprise Integrations Analyst | [Apply](https://www.linkedin.com/jobs/view/4502179083) |
 | 2026-12-08 | Enterprise Integrations Analyst* | [Apply](https://www.linkedin.com/jobs/view/4491167261) |
-
-## Merck Group - Bengaluru, Karnataka, India
-| Date | Job Title | Link |
-|---|---|---|
-| 2026-12-13 | HR Solutions Application Engineer | [Apply](https://www.linkedin.com/jobs/view/4501780440) |
 
 ## Merck Healthcare - Bengaluru, Karnataka, India
 | Date | Job Title | Link |
@@ -1099,9 +1220,15 @@
 ## Milestone Technologies, Inc. - Kochi, Kerala, India
 | Date | Job Title | Link |
 |---|---|---|
+| 2026-12-17 | Salesforce ITSM Business Analyst | [Apply](https://www.linkedin.com/jobs/view/4476446354) |
 | 2026-12-12 | Salesforce Developers | [Apply](https://www.linkedin.com/jobs/view/4491696980) |
 | 2026-12-12 | Salesforce Lead | [Apply](https://www.linkedin.com/jobs/view/4483431642) |
 | 2026-12-09 | Salesforce Developer | [Apply](https://www.linkedin.com/jobs/view/4490459733) |
+
+## MillerKnoll - Bengaluru, Karnataka, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-11-30 | Associate Software Engineer – Salesforce | [Apply](https://www.linkedin.com/jobs/view/4461985653) |
 
 ## MiniMed - Pune Division, Maharashtra, India
 | Date | Job Title | Link |
@@ -1112,6 +1239,7 @@
 ## Mirketa Inc - Noida, Uttar Pradesh, India
 | Date | Job Title | Link |
 |---|---|---|
+| 2026-11-24 | Senior Technical Project Manager Salesforce | [Apply](https://www.linkedin.com/jobs/view/4494728644) |
 | 2026-10-20 | Technical Delivery Director – Salesforce | [Apply](https://www.linkedin.com/jobs/view/4480733415) |
 
 ## Mitratech - Hyderabad, Telangana, India
@@ -1124,11 +1252,6 @@
 |---|---|---|
 | 2026-12-15 | Senior ServiceNow Developer | [Apply](https://www.linkedin.com/jobs/view/4492698710) |
 
-## MongoDB - Bengaluru, Karnataka, India
-| Date | Job Title | Link |
-|---|---|---|
-| 2026-11-27 | Account Development Representative | [Apply](https://www.linkedin.com/jobs/view/4443971588) |
-
 ## MongoDB - Gurugram, Haryana, India
 | Date | Job Title | Link |
 |---|---|---|
@@ -1136,7 +1259,6 @@
 | 2026-12-09 | Technical Staff Engineer - Salesforce | [Apply](https://www.linkedin.com/jobs/view/4467723562) |
 | 2026-12-07 | Senior Engineer - GTM Tech | [Apply](https://www.linkedin.com/jobs/view/4457048331) |
 | 2026-12-05 | Salesforce Developer III | [Apply](https://www.linkedin.com/jobs/view/4465830708) |
-| 2026-12-03 | Account Development Representative | [Apply](https://www.linkedin.com/jobs/view/4446115034) |
 | 2026-11-27 | Salesforce Technical Lead | [Apply](https://www.linkedin.com/jobs/view/4435101485) |
 | 2026-11-27 | Senior Administrator - Business Systems | [Apply](https://www.linkedin.com/jobs/view/4435582083) |
 
@@ -1149,6 +1271,11 @@
 | Date | Job Title | Link |
 |---|---|---|
 | 2026-12-18 | Salesforce Developer | [Apply](https://www.linkedin.com/jobs/view/4502082868) |
+
+## Morgan Stanley - Mumbai, Maharashtra, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-17 | Site Reliability Engineer_Director_Data & Analytics | [Apply](https://www.linkedin.com/jobs/view/4495284058) |
 
 ## Morningstar - Mumbai, Maharashtra, India
 | Date | Job Title | Link |
@@ -1171,6 +1298,11 @@
 |---|---|---|
 | 2026-12-08 | Senior Salesforce Developer | [Apply](https://www.linkedin.com/jobs/view/4489796291) |
 
+## Mphasis - Hyderabad, Telangana, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-15 | Delivery Module Lead | [Apply](https://www.linkedin.com/jobs/view/4502646490) |
+
 ## Mphasis - Mumbai, Maharashtra, India
 | Date | Job Title | Link |
 |---|---|---|
@@ -1182,11 +1314,15 @@
 |---|---|---|
 | 2026-12-09 | Delivery Module Lead | [Apply](https://www.linkedin.com/jobs/view/4491769246) |
 
+## MyCareernet - Hyderabad, Telangana, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-17 | Campaign Operations Project Specialist_106877 | [Apply](https://www.linkedin.com/jobs/view/4499136012) |
+
 ## Myridius - Pune District, Maharashtra, India
 | Date | Job Title | Link |
 |---|---|---|
 | 2026-12-15 | Salesforce Project Manager | [Apply](https://www.linkedin.com/jobs/view/4502625382) |
-| 2026-12-10 | Senior Salesforce Technical Architect | [Apply](https://www.linkedin.com/jobs/view/4500683273) |
 
 ## N28 Technologies - Chhuriya, Chhattisgarh, India
 | Date | Job Title | Link |
@@ -1199,54 +1335,68 @@ Senior Salesforce Developer (India) | [Apply](https://www.linkedin.com/jobs/view
 |---|---|---|
 | 2026-08-14 | Staff Engineer, Salesforce | [Apply](https://www.linkedin.com/jobs/view/4438085651) |
 
-## NTT DATA North America - Bangalore Urban, Karnataka, India
-| Date | Job Title | Link |
-|---|---|---|
-| 2026-12-16 | Salesforce CPQ Architect | [Apply](https://www.linkedin.com/jobs/view/4478395159) |
-| 2026-12-16 | Salesforce Architect | [Apply](https://www.linkedin.com/jobs/view/4478379808) |
-
 ## NTT DATA North America - Chennai, Tamil Nadu, India
 | Date | Job Title | Link |
 |---|---|---|
 | 2026-12-09 | Oracle Fusion Sales / SFA & Customer Data Management Lead | [Apply](https://www.linkedin.com/jobs/view/4491572844) |
 
-## NTT DATA North America - Delhi, Delhi, India
+## NTT DATA, Inc. - Delhi, Delhi, India
 | Date | Job Title | Link |
 |---|---|---|
-| 2026-12-14 | Salesforce Sr. Dev | [Apply](https://www.linkedin.com/jobs/view/4449999730) |
+| 2026-12-10 | SOC Analyst L2 | [Apply](https://www.linkedin.com/jobs/view/4409288239) |
 
-## NTT DATA North America - Neem Ka Thana, Rajasthan, India
+## Nasuni - Hyderabad, Telangana, India
 | Date | Job Title | Link |
 |---|---|---|
-| 2026-12-16 | Salesforce CPQ Architect | [Apply](https://www.linkedin.com/jobs/view/4461555948) |
-
-## NTT DATA North America - Nim ka Thana, Rajasthan, India
-| Date | Job Title | Link |
-|---|---|---|
-| 2026-11-28 | Salesforce Architect | [Apply](https://www.linkedin.com/jobs/view/4462835434) |
-
-## NTT DATA North America - Pune Division, Maharashtra, India
-| Date | Job Title | Link |
-|---|---|---|
-| 2026-12-14 | Senior Salesforce CPQ Developer | [Apply](https://www.linkedin.com/jobs/view/4478397114) |
+| 2026-12-14 | Senior Business Intelligence Engineer | [Apply](https://www.linkedin.com/jobs/view/4502259828) |
 
 ## Neev - Bengaluru, Karnataka, India
 | Date | Job Title | Link |
 |---|---|---|
 | 2026-12-17 | SAP SF Consultant- PMGM & SPCDP | [Apply](https://www.linkedin.com/jobs/view/4502367431) |
 
+## Neo4j - Delhi, Delhi, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-18 | Business Development Representative - Enterprise (Bangalore) | [Apply](https://www.linkedin.com/jobs/view/4503992488) |
+
+## Nestlé IT & Digital Americas - Bengaluru, Karnataka, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-10 | Data Engineer | [Apply](https://www.linkedin.com/jobs/view/4500698920) |
+
+## Nestlé Nespresso SA - Bengaluru, Karnataka, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-10-21 | CoE Specialist | [Apply](https://www.linkedin.com/jobs/view/4482092277) |
+
 ## NetApp - Bengaluru, Karnataka, India
 | Date | Job Title | Link |
 |---|---|---|
 | 2026-12-18 | Business Support Operations Program Manager | [Apply](https://www.linkedin.com/jobs/view/4503988172) |
 | 2026-12-18 | Sales Analyst | [Apply](https://www.linkedin.com/jobs/view/4502541722) |
+| 2026-12-18 | Technical Support Engineer | [Apply](https://www.linkedin.com/jobs/view/4503984442) |
 | 2026-12-16 | Sales Ops Program Mgr | [Apply](https://www.linkedin.com/jobs/view/4503072726) |
 | 2026-12-16 | Professional Services Engineer | [Apply](https://www.linkedin.com/jobs/view/4503085093) |
 | 2026-12-15 | Supportability Engineer | [Apply](https://www.linkedin.com/jobs/view/4500702575) |
 | 2026-12-09 | SFDC Developer | [Apply](https://www.linkedin.com/jobs/view/4498326356) |
-| 2026-12-09 | Salesforce Developer | [Apply](https://www.linkedin.com/jobs/view/4497942888) |
 | 2026-12-09 | Certinia (formerly FinancialForce) Salesforce Developer & Administrator | [Apply](https://www.linkedin.com/jobs/view/4497965028) |
+| 2026-12-09 | Salesforce Developer | [Apply](https://www.linkedin.com/jobs/view/4497942888) |
+| 2026-12-09 | Technical Account Manager | [Apply](https://www.linkedin.com/jobs/view/4498330227) |
+| 2026-12-09 | SAP CRM Technical Lead | [Apply](https://www.linkedin.com/jobs/view/4498329260) |
+| 2026-12-09 | Full stack Developer / AI developer (java , angular , spring boot) | [Apply](https://www.linkedin.com/jobs/view/4497957218) |
 | 2026-11-06 | CPQ modeler | [Apply](https://www.linkedin.com/jobs/view/4488132972) |
+
+## NetApp - Mumbai Metropolitan Region
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-01 | Consulting Solutions Engineer | [Apply](https://www.linkedin.com/jobs/view/4495110077) |
+| 2026-12-01 | Senior Client Executive | [Apply](https://www.linkedin.com/jobs/view/4495105304) |
+
+## Netradyne - Bengaluru, Karnataka, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-16 | Staff Engineer - Business Systems - Salesforce | [Apply](https://www.linkedin.com/jobs/view/4501892419) |
 
 ## Netskope - India
 | Date | Job Title | Link |
@@ -1283,14 +1433,20 @@ Senior Salesforce Developer (India) | [Apply](https://www.linkedin.com/jobs/view
 ## Nextpower - Hyderabad, Telangana, India
 | Date | Job Title | Link |
 |---|---|---|
+| 2026-12-19 | Sales operations Analyst | [Apply](https://www.linkedin.com/jobs/view/4415618417) |
 | 2026-12-07 | Senior Salesforce CPQ Developer | [Apply](https://www.linkedin.com/jobs/view/4498424608) |
-| 2026-11-27 | Sales operations Analyst | [Apply](https://www.linkedin.com/jobs/view/4415618417) |
+| 2026-12-07 | Senior Technical Program Manager | [Apply](https://www.linkedin.com/jobs/view/4498460709) |
 
 ## NiCE - Pune City, Maharashtra, India
 | Date | Job Title | Link |
 |---|---|---|
 | 2026-12-18 | Business Applications Analyst (Salesforce Admin, CPQ) | [Apply](https://www.linkedin.com/jobs/view/4502555053) |
 | 2026-12-11 | Senior Business Applications Analyst (Salesforce admin, CPQ) | [Apply](https://www.linkedin.com/jobs/view/4499183137) |
+
+## Nike - Karnataka, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-11-26 | Lead Software Engineer, ITC | [Apply](https://www.linkedin.com/jobs/view/4493928906) |
 
 ## Norstella - Bengaluru East, Karnataka, India
 | Date | Job Title | Link |
@@ -1312,14 +1468,10 @@ Senior Salesforce Developer (India) | [Apply](https://www.linkedin.com/jobs/view
 |---|---|---|
 | 2026-12-15 | Technical Lead - Salesforce CPQ / RCA | [Apply](https://www.linkedin.com/jobs/view/4502293553) |
 
-## Oetiker Group - Pune/Pimpri-Chinchwad Area
-| Date | Job Title | Link |
-|---|---|---|
-| 2026-12-17 | Business Process & Digital Transformation Specialist, Lead-to-Cash / SAP/SF | [Apply](https://www.linkedin.com/jobs/view/4493481876) |
-
 ## Okta - Bengaluru, Karnataka, India
 | Date | Job Title | Link |
 |---|---|---|
+| 2026-12-19 | Senior Software Engineer Salesforce | [Apply](https://www.linkedin.com/jobs/view/4470159873) |
 | 2026-12-08 | Staff Engineer - Salesforce Developer | [Apply](https://www.linkedin.com/jobs/view/4361747166) |
 | 2026-12-07 | Senior Business Technology Analyst | [Apply](https://www.linkedin.com/jobs/view/4496456317) |
 
@@ -1327,6 +1479,11 @@ Senior Salesforce Developer (India) | [Apply](https://www.linkedin.com/jobs/view
 | Date | Job Title | Link |
 |---|---|---|
 | 2026-12-15 | Salesforce Master Developer, Global (Based in Hyderabad, India) | [Apply](https://www.linkedin.com/jobs/view/4501436610) |
+
+## Omnisavant.ai - Chennai, Tamil Nadu, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-11-26 | GTM Associate | [Apply](https://www.linkedin.com/jobs/view/4494979703) |
 
 ## Open Systems - Noida, Uttar Pradesh, India
 | Date | Job Title | Link |
@@ -1339,34 +1496,23 @@ Senior Salesforce Developer (India) | [Apply](https://www.linkedin.com/jobs/view
 |---|---|---|
 | 2026-12-02 | Software Engineering Lead- Salesforce Developer, AI Enabled | [Apply](https://www.linkedin.com/jobs/view/4497860343) |
 | 2026-11-20 | Senior Software Engineer Lead- Salesforce - LWC | [Apply](https://www.linkedin.com/jobs/view/4492953756) |
+| 2026-10-06 | Software Engineering Lead | [Apply](https://www.linkedin.com/jobs/view/4476387576) |
 
 ## Oracle - Bengaluru, Karnataka, India
 | Date | Job Title | Link |
 |---|---|---|
 | 2026-12-09 | Principal Application Software Engineer | [Apply](https://www.linkedin.com/jobs/view/4497950938) |
-| 2026-11-28 | CX - Oracle Fusion Field Service Cloud Software Engineer with 5+ years’ experience | [Apply](https://www.linkedin.com/jobs/view/4494219645) |
+| 2026-11-28 | CX - Oracle Fusion Field Service Cloud Software Engineer with 5+ years’ experience | [Apply](https://www.linkedin.com/jobs/view/4494221526) |
 
 ## Oracle - Hyderabad, Telangana, India
 | Date | Job Title | Link |
 |---|---|---|
 | 2026-12-19 | Lead Principal Application Solution Developer | [Apply](https://www.linkedin.com/jobs/view/4502524323) |
-| 2026-12-09 | Principal Application Software Engineer | [Apply](https://www.linkedin.com/jobs/view/4497970124) |
-| 2026-11-28 | CX - Oracle Fusion Field Service Cloud Software Engineer with 5+ years’ experience | [Apply](https://www.linkedin.com/jobs/view/4494230180) |
 
 ## Oracle - Mumbai Metropolitan Region
 | Date | Job Title | Link |
 |---|---|---|
 | 2026-12-17 | Sales Director-Tech Cloud | [Apply](https://www.linkedin.com/jobs/view/4485088304) |
-
-## Oracle - Mumbai, Maharashtra, India
-| Date | Job Title | Link |
-|---|---|---|
-| 2026-12-02 | Enterprise Sales – Oracle Fusion/ Cloud ERP | [Apply](https://www.linkedin.com/jobs/view/4495174347) |
-
-## Oracle - Noida, Uttar Pradesh, India
-| Date | Job Title | Link |
-|---|---|---|
-| 2026-12-18 | Principal Consultant | [Apply](https://www.linkedin.com/jobs/view/4494218196) |
 
 ## Oracle - Trivandrum, Kerala, India
 | Date | Job Title | Link |
@@ -1403,10 +1549,11 @@ Senior Salesforce Developer (India) | [Apply](https://www.linkedin.com/jobs/view
 |---|---|---|
 | 2026-12-08 | Salesforce Engineer | [Apply](https://www.linkedin.com/jobs/view/4499868253) |
 
-## Otto Group one.O - Hyderabad, Telangana, India
+## OutSystems - Bengaluru, Karnataka, India
 | Date | Job Title | Link |
 |---|---|---|
-| 2026-11-23 | Senior Salesforce Developer | [Apply](https://www.linkedin.com/jobs/view/4493701303) |
+| 2026-12-04 | AI Quality Tester (Manual & Automation) - Salesforce & CPQ Domain | [Apply](https://www.linkedin.com/jobs/view/4414678222) |
+| 2026-12-04 | Senior Quality Tester | [Apply](https://www.linkedin.com/jobs/view/4462441428) |
 
 ## PamTen Inc - India
 | Date | Job Title | Link |
@@ -1416,14 +1563,21 @@ Senior Salesforce Developer (India) | [Apply](https://www.linkedin.com/jobs/view
 ## Parexel - Serilingampalli, Telangana, India
 | Date | Job Title | Link |
 |---|---|---|
-| 2026-12-12 | Senior Salesforce Functional Analyst | [Apply](https://www.linkedin.com/jobs/view/4484896191) |
 | 2026-12-12 | Senior Salesforce Developer | [Apply](https://www.linkedin.com/jobs/view/4484883230) |
+| 2026-12-12 | Senior Salesforce Functional Analyst | [Apply](https://www.linkedin.com/jobs/view/4484896191) |
+
+## Paylocity - Bengaluru, Karnataka, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-16 | Programmer Salesforce | [Apply](https://www.linkedin.com/jobs/view/4494132337) |
+| 2026-12-05 | Programmer Salesforce, CPQ | [Apply](https://www.linkedin.com/jobs/view/4489994660) |
 
 ## Payoneer - Gurugram, Haryana, India
 | Date | Job Title | Link |
 |---|---|---|
 | 2026-12-17 | Salesforce Engineer | [Apply](https://www.linkedin.com/jobs/view/4495277848) |
 | 2026-12-17 | Salesforce Team Lead | [Apply](https://www.linkedin.com/jobs/view/4495295336) |
+| 2026-12-14 | GTM Tech Stack Operations Specialist | [Apply](https://www.linkedin.com/jobs/view/4501964158) |
 
 ## PeriScan – AI Business Card Scanner - Arvi, Maharashtra, India
 | Date | Job Title | Link |
@@ -1435,21 +1589,28 @@ Senior Salesforce Developer (India) | [Apply](https://www.linkedin.com/jobs/view
 |---|---|---|
 | 2026-12-16 | Senior ServiceNow Developer | [Apply](https://www.linkedin.com/jobs/view/4501122169) |
 
+## Point72 - Bengaluru, Karnataka, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-10-30 | SOC Manager | [Apply](https://www.linkedin.com/jobs/view/4485312848) |
+
 ## PrimeSoft Solutions, Inc. - Hyderabad, Telangana, India
 | Date | Job Title | Link |
 |---|---|---|
 | 2026-11-20 | Senior Director - Business Development | [Apply](https://www.linkedin.com/jobs/view/4489718856) |
 
+## Prudent Technologies and Consulting, Inc. - Mumbai, Maharashtra, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-09 | Splunk Engineer | [Apply](https://www.linkedin.com/jobs/view/4499327595) |
+
 ## PwC Acceleration Center India - Bengaluru East, Karnataka, India
 | Date | Job Title | Link |
 |---|---|---|
+| 2026-12-18 | Managed Services TDR  Pod - Splunk - Senior Associate -Cyber Managed services -Consult | [Apply](https://www.linkedin.com/jobs/view/4502511681) |
 | 2026-12-15 | Salesforce Revenue Cloud- Manager | [Apply](https://www.linkedin.com/jobs/view/4484359094) |
 | 2026-12-07 | Salesforce LwC/ Agentforce- Sr. Associate | [Apply](https://www.linkedin.com/jobs/view/4454126391) |
-
-## PwC Acceleration Center India - Hyderabad, Telangana, India
-| Date | Job Title | Link |
-|---|---|---|
-| 2026-12-11 | Oracle Cx - Manager | [Apply](https://www.linkedin.com/jobs/view/4491907783) |
+| 2026-12-02 | AES Salesforce CGRE Mobility Developer – Associate | [Apply](https://www.linkedin.com/jobs/view/4488207741) |
 
 ## PwC India - Noida, Uttar Pradesh, India
 | Date | Job Title | Link |
@@ -1476,6 +1637,18 @@ Senior Salesforce Developer (India) | [Apply](https://www.linkedin.com/jobs/view
 |---|---|---|
 | 2026-09-28 | Senior Salesforce Developer | [Apply](https://www.linkedin.com/jobs/view/4471375850) |
 
+## Quadrafort Technologies - Noida, Uttar Pradesh, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-07 | Salesforce Project Manager | [Apply](https://www.linkedin.com/jobs/view/4498059699) |
+| 2026-12-07 | Salesforce Business Analyst | [Apply](https://www.linkedin.com/jobs/view/4498058769) |
+| 2026-11-21 | Lead Salesforce Developer | [Apply](https://www.linkedin.com/jobs/view/4492870682) |
+
+## QualityAI - Greater Kolkata Area
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-10-22 | Salesforce Automation QE | [Apply](https://www.linkedin.com/jobs/view/4472486764) |
+
 ## Qualys - Pune Division, Maharashtra, India
 | Date | Job Title | Link |
 |---|---|---|
@@ -1485,6 +1658,36 @@ Senior Salesforce Developer (India) | [Apply](https://www.linkedin.com/jobs/view
 | Date | Job Title | Link |
 |---|---|---|
 | 2026-12-15 | Servicenow CSM Developer | [Apply](https://www.linkedin.com/jobs/view/4497532269) |
+
+## Quickbase - Bengaluru, Karnataka, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-01 | Director, Systems Architecture & Modernization | [Apply](https://www.linkedin.com/jobs/view/4487160961) |
+
+## RIB Software - Greater Kolkata Area
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-04 | Customer Care Technology and AI Enablement Manager | [Apply](https://www.linkedin.com/jobs/view/4498519469) |
+
+## RTX - Bengaluru, Karnataka, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-18 | Senior Manager - SnowFlake Architect | [Apply](https://www.linkedin.com/jobs/view/4471445118) |
+
+## RX Global - Chennai, Tamil Nadu, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-08 | Salesforce Data 360 Developer | [Apply](https://www.linkedin.com/jobs/view/4499851226) |
+
+## RainFocus - Mawal, Maharashtra, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-11-21 | Sales Engineer (Remote) | [Apply](https://www.linkedin.com/jobs/view/4493287982) |
+
+## RandomTrees - Greater Kolkata Area
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-11-11 | Lead Snowflake Data Engineer | [Apply](https://www.linkedin.com/jobs/view/4489658870) |
 
 ## Randstad Enterprise - Hyderabad, Telangana, India
 | Date | Job Title | Link |
@@ -1497,15 +1700,31 @@ Senior Salesforce Developer (India) | [Apply](https://www.linkedin.com/jobs/view
 | 2026-12-13 | Specialist - Inside Sales | [Apply](https://www.linkedin.com/jobs/view/4291068868) |
 | 2026-12-09 | Senior Enterprise Specialist - Sales Development | [Apply](https://www.linkedin.com/jobs/view/4499325290) |
 
+## Relanto - Bengaluru, Karnataka, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-09-09 | Salesforce Business Analyst | [Apply](https://www.linkedin.com/jobs/view/4463822445) |
+
+## Revantage, A Blackstone Portfolio Company - Bengaluru, Karnataka, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-01 | Associate, Salesforce Expert | [Apply](https://www.linkedin.com/jobs/view/4488847742) |
+
 ## Rialtes - Dehradun, Uttarakhand, India
 | Date | Job Title | Link |
 |---|---|---|
 | 2026-12-02 | Associate Director, Salesforce | [Apply](https://www.linkedin.com/jobs/view/4496958476) |
 
+## Rockwell Automation - Chunar, Uttar Pradesh, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-14 | MDM Engineer | [Apply](https://www.linkedin.com/jobs/view/4501910168) |
+
 ## Rockwell Automation - Pune Division, Maharashtra, India
 | Date | Job Title | Link |
 |---|---|---|
-| 2026-11-27 | Salesforce Engineer | [Apply](https://www.linkedin.com/jobs/view/4495807464) |
+| 2026-12-19 | Salesforce Engineer | [Apply](https://www.linkedin.com/jobs/view/4495807464) |
+| 2026-12-14 | MDM Engineer | [Apply](https://www.linkedin.com/jobs/view/4501902407) |
 
 ## Rubrik - Bengaluru, Karnataka, India
 | Date | Job Title | Link |
@@ -1516,6 +1735,16 @@ Senior Salesforce Developer (India) | [Apply](https://www.linkedin.com/jobs/view
 | 2026-12-10 | Senior Renewals Operations Analyst | [Apply](https://www.linkedin.com/jobs/view/4484418771) |
 | 2026-12-07 | Director - Renewals and Quote Desk Strategy & Ops | [Apply](https://www.linkedin.com/jobs/view/4491279987) |
 | 2026-11-30 | Manager, Renewals | [Apply](https://www.linkedin.com/jobs/view/4464009592) |
+
+## Rubrik - India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-04 | Sales Specialist SaaS, India | [Apply](https://www.linkedin.com/jobs/view/4490383912) |
+
+## Rubrik - Mumbai Metropolitan Region
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-07 | Regional Director/Sales Leader, West (India) | [Apply](https://www.linkedin.com/jobs/view/4499223352) |
 
 ## Rubrik - Mumbai, Maharashtra, India
 | Date | Job Title | Link |
@@ -1542,16 +1771,10 @@ Senior Salesforce Developer (India) | [Apply](https://www.linkedin.com/jobs/view
 |---|---|---|
 | 2026-12-10 | Manager, Salesforce & Order-to-Cash (OTC) Support Operations | [Apply](https://www.linkedin.com/jobs/view/4499722051) |
 
-## SAP - Delhi, India
-| Date | Job Title | Link |
-|---|---|---|
-| 2026-12-09 | Senior Solution Sales Executive - SAP Concur | [Apply](https://www.linkedin.com/jobs/view/4499381447) |
-
 ## SAP - Mumbai, Maharashtra, India
 | Date | Job Title | Link |
 |---|---|---|
 | 2026-12-09 | Senior Solution Sales Executive - SAP Concur | [Apply](https://www.linkedin.com/jobs/view/4499386267) |
-| 2026-12-01 | Solution Sales Expert - Finance (oCFO) / Cloud ERP Solution | [Apply](https://www.linkedin.com/jobs/view/4426910053) |
 
 ## SMS-Magic - Pune Division, Maharashtra, India
 | Date | Job Title | Link |
@@ -1566,6 +1789,7 @@ Senior Salesforce Developer (India) | [Apply](https://www.linkedin.com/jobs/view
 ## SPAR Solutions - Pune Division, Maharashtra, India
 | Date | Job Title | Link |
 |---|---|---|
+| 2026-10-08 | Senior Salesforce Developer | [Apply](https://www.linkedin.com/jobs/view/4475766820) |
 | 2025-12-03 | Sr. Salesforce Developer | [Apply](https://www.linkedin.com/jobs/view/4342060339) |
 
 ## SUN PHARMA - Mumbai Metropolitan Region
@@ -1577,7 +1801,10 @@ Senior Salesforce Developer (India) | [Apply](https://www.linkedin.com/jobs/view
 ## SalesForce-ad - Bengaluru, Karnataka, India
 | Date | Job Title | Link |
 |---|---|---|
+| 2026-12-16 | Director, Technical Consulting (Data & AI) | [Apply](https://www.linkedin.com/jobs/view/4503065157) |
+| 2026-12-15 | Manager Technical Consulting (Salesforce Financial Services) | [Apply](https://www.linkedin.com/jobs/view/4502636528) |
 | 2026-12-14 | Manager/Senior Manager , Technical Consulting ,Revenue Cloud/Comms Cloud (Salesforce Exp mandatory) | [Apply](https://www.linkedin.com/jobs/view/4502236591) |
+| 2026-12-14 | Solution Builder (Technical Builder) - BLR | [Apply](https://www.linkedin.com/jobs/view/4501946150) |
 | 2026-12-14 | Salesforce Technical Architect (FSC Cloud exp mandatory) | [Apply](https://www.linkedin.com/jobs/view/4502228847) |
 | 2026-12-01 | Salesforce Technical Architect - FSC Cloud / Health Cloud | [Apply](https://www.linkedin.com/jobs/view/4496703407) |
 
@@ -1591,7 +1818,9 @@ Senior Salesforce Developer (India) | [Apply](https://www.linkedin.com/jobs/view
 |---|---|---|
 | 2026-12-14 | Director, Technical Consulting (Salesforce Data & Marketing Cloud) | [Apply](https://www.linkedin.com/jobs/view/4502227849) |
 | 2026-12-14 | Customer Success Manager (Salesforce technical exp mandatory) | [Apply](https://www.linkedin.com/jobs/view/4502237612) |
+| 2026-12-14 | Technical Architect - Communication Cloud | [Apply](https://www.linkedin.com/jobs/view/4502236592) |
 | 2026-12-14 | Salesforce Technical Architect - Education cloud | [Apply](https://www.linkedin.com/jobs/view/4502247009) |
+| 2026-12-14 | Product Management Director, AI SRE and Event Intelligence | [Apply](https://www.linkedin.com/jobs/view/4501939396) |
 
 ## SalesForce-ad - Mumbai, Maharashtra, India
 | Date | Job Title | Link |
@@ -1601,50 +1830,55 @@ Senior Salesforce Developer (India) | [Apply](https://www.linkedin.com/jobs/view
 ## Salesforce - Bengaluru, Karnataka, India
 | Date | Job Title | Link |
 |---|---|---|
-| 2026-12-17 | Named Account Executive - Automotive Industry | [Apply](https://www.linkedin.com/jobs/view/4503471186) |
-| 2026-12-16 | Technical Architect/Senior Technical Architect (Revenue/CPQ) | [Apply](https://www.linkedin.com/jobs/view/4478521709) |
 | 2026-12-16 | Director, Technical Consulting (Data & AI) | [Apply](https://www.linkedin.com/jobs/view/4503056761) |
+| 2026-12-16 | Technical Architect/Senior Technical Architect (Revenue/CPQ) | [Apply](https://www.linkedin.com/jobs/view/4478521709) |
 | 2026-12-15 | Manager Technical Consulting (Salesforce Financial Services) | [Apply](https://www.linkedin.com/jobs/view/4502646144) |
 | 2026-12-14 | Salesforce Technical Architect (FSC Cloud exp mandatory) | [Apply](https://www.linkedin.com/jobs/view/4501983538) |
-| 2026-12-14 | Manager/Senior Manager , Technical Consulting ,Revenue Cloud/Comms Cloud (Salesforce Exp mandatory) | [Apply](https://www.linkedin.com/jobs/view/4501977752) |
-| 2026-12-14 | Technical Architect - Communication Cloud | [Apply](https://www.linkedin.com/jobs/view/4501976809) |
 | 2026-12-14 | Solution Builder (Technical Builder) - BLR | [Apply](https://www.linkedin.com/jobs/view/4501930884) |
+| 2026-12-14 | Technical Architect - Communication Cloud | [Apply](https://www.linkedin.com/jobs/view/4501976809) |
+| 2026-12-14 | Salesforce Technical Architect - Consumer Goods | [Apply](https://www.linkedin.com/jobs/view/4501974897) |
+| 2026-12-14 | Manager/Senior Manager , Technical Consulting ,Revenue Cloud/Comms Cloud (Salesforce Exp mandatory) | [Apply](https://www.linkedin.com/jobs/view/4501977752) |
+| 2026-12-11 | Solutions Builder (Strategic Builder) | [Apply](https://www.linkedin.com/jobs/view/4479794376) |
 | 2026-12-11 | Director, Technical Consulting – Salesforce Principal Architect (Consumer Goods Domain) | [Apply](https://www.linkedin.com/jobs/view/4501372735) |
 | 2026-12-09 | Director, Technical Consulting - FSC Cloud and Financial Services | [Apply](https://www.linkedin.com/jobs/view/4500252387) |
 | 2026-12-07 | Senior Salesforce Developer/Consultant (Health Cloud) | [Apply](https://www.linkedin.com/jobs/view/4499284185) |
 | 2026-12-06 | Director, Growth Multiplier (Salesforce Practice) | [Apply](https://www.linkedin.com/jobs/view/4498987078) |
 | 2026-12-02 | Salesforce Technical Architect - FSC Cloud / Health Cloud | [Apply](https://www.linkedin.com/jobs/view/4368188332) |
-| 2026-12-01 | Agentforce Technical Architect( Salesforce exp is a must) | [Apply](https://www.linkedin.com/jobs/view/4496712235) |
 | 2026-12-01 | Senior Technical Consultant – Salesforce Health Cloud \| Healthcare Domain Experience Mandatory | [Apply](https://www.linkedin.com/jobs/view/4496770396) |
-| 2026-11-30 | Salesforce Technical Architect-Healthcare Domain (SF Tech Arch exp mandatory) | [Apply](https://www.linkedin.com/jobs/view/4491496208) |
-| 2026-11-30 | Salesforce Senior Technical Architect (CTA Aspirants) | [Apply](https://www.linkedin.com/jobs/view/4430456352) |
-| 2026-11-30 | Salesforce Solution Architect / Senior Solution Architect - Lifesciences | [Apply](https://www.linkedin.com/jobs/view/4446707860) |
-| 2026-11-30 | Senior Manager, Technical Consulting -Telecom/Comms domain (Salesforce Technical Architect exp mandatory) | [Apply](https://www.linkedin.com/jobs/view/4464335588) |
-| 2026-11-30 | Salesforce Technical Architect- Automotive Cloud | [Apply](https://www.linkedin.com/jobs/view/4489454174) |
-| 2026-11-30 | Customer Success Manager – Informatica Implementation Experience (CDI / Data Governance/ MDM) | [Apply](https://www.linkedin.com/jobs/view/4479280513) |
-| 2026-11-30 | Senior Technical Consultant - Revenue/Fins/Communications/Health Cloud | [Apply](https://www.linkedin.com/jobs/view/4472730656) |
-| 2026-11-30 | Salesforce Technical Architect(Education cloud ) | [Apply](https://www.linkedin.com/jobs/view/4495817970) |
-| 2026-11-30 | Salesforce DevOps - Technical Architect | [Apply](https://www.linkedin.com/jobs/view/4469111734) |
-| 2026-11-30 | Success Architect-Salesforce Field Service | [Apply](https://www.linkedin.com/jobs/view/4485321366) |
-| 2026-11-30 | Technical Architect - Slack Exp mandatory | [Apply](https://www.linkedin.com/jobs/view/4490702175) |
-| 2026-11-30 | Territory Account Executive - IT/ITES | [Apply](https://www.linkedin.com/jobs/view/4416086197) |
-| 2026-11-30 | Customer Success Manager (Salesforce technical exp mandatory) | [Apply](https://www.linkedin.com/jobs/view/4438235190) |
-| 2026-11-30 | Salesforce Technical Architect | [Apply](https://www.linkedin.com/jobs/view/4415361762) |
-| 2026-11-30 | Senior Salesforce Technical Architect - Life Sciences | [Apply](https://www.linkedin.com/jobs/view/4448960520) |
-| 2026-11-30 | Agentforce and Data360 Consumption Lead | [Apply](https://www.linkedin.com/jobs/view/4494605546) |
-| 2026-11-30 | Director - Technical Consulting ( Financial Services Cloud /Revenue Cloud / Comms Cloud / Telecom ) | [Apply](https://www.linkedin.com/jobs/view/4478522767) |
-| 2026-11-30 | Director, Solutions Builder (Builder Portfolio Leader) | [Apply](https://www.linkedin.com/jobs/view/4484746292) |
-| 2026-11-30 | Salesforce Senior Technical Consultant (SF B2B Commerce Cloud exp mandatory) | [Apply](https://www.linkedin.com/jobs/view/4491795752) |
-| 2026-11-30 | Director, Technical Consulting (Salesforce Data & Marketing Cloud) | [Apply](https://www.linkedin.com/jobs/view/4408527938) |
-| 2026-11-30 | Salesforce Technical Manager ( Salesforce Technical Architect exp is Manadatory ) | [Apply](https://www.linkedin.com/jobs/view/4386780912) |
-| 2026-11-30 | Senior Technical Consultant - Loyalty Cloud | [Apply](https://www.linkedin.com/jobs/view/4491508714) |
-| 2026-11-30 | Salesforce Technical Architect (Revenue Cloud Or Salesforce CPQ)/Healthcare/FINS | [Apply](https://www.linkedin.com/jobs/view/4366720808) |
-| 2026-11-30 | Salesforce Technical Architect - B2B Commerce | [Apply](https://www.linkedin.com/jobs/view/4493909720) |
-| 2026-11-30 | Customer Success Manager (Salesforce Commerce Cloud / Demandware exp mandatory) | [Apply](https://www.linkedin.com/jobs/view/4449499648) |
-| 2026-11-30 | Customer Success Manager -Marketing Cloud | [Apply](https://www.linkedin.com/jobs/view/4461749722) |
+| 2026-12-01 | Agentforce Technical Architect( Salesforce exp is a must) | [Apply](https://www.linkedin.com/jobs/view/4496712235) |
 | 2026-11-30 | Territory Account Executive | [Apply](https://www.linkedin.com/jobs/view/4490728978) |
+| 2026-11-30 | Technical Architect — Tableau Next | [Apply](https://www.linkedin.com/jobs/view/4484091335) |
+| 2026-11-30 | Salesforce Senior Technical Consultant (SF B2B Commerce Cloud exp mandatory) | [Apply](https://www.linkedin.com/jobs/view/4491795752) |
+| 2026-11-30 | Agentforce and Data360 Consumption Lead | [Apply](https://www.linkedin.com/jobs/view/4494605546) |
+| 2026-11-30 | Solution Architect - Slack exp mandatory | [Apply](https://www.linkedin.com/jobs/view/4490586821) |
+| 2026-11-30 | Salesforce Technical Architect- Automotive Cloud | [Apply](https://www.linkedin.com/jobs/view/4489454174) |
+| 2026-11-30 | Data Cloud/Data 360 Architect (MC experience also required) | [Apply](https://www.linkedin.com/jobs/view/4369448099) |
+| 2026-11-30 | Senior Salesforce Technical Architect - Life Sciences | [Apply](https://www.linkedin.com/jobs/view/4448960520) |
+| 2026-11-30 | Customer Success Manager - Marketing Cloud | [Apply](https://www.linkedin.com/jobs/view/4479266960) |
+| 2026-11-30 | Senior Technical Consultant - Revenue/Fins/Communications/Health Cloud | [Apply](https://www.linkedin.com/jobs/view/4472730656) |
+| 2026-11-30 | Salesforce Technical Architect-Healthcare Domain (SF Tech Arch exp mandatory) | [Apply](https://www.linkedin.com/jobs/view/4491496208) |
+| 2026-11-30 | Senior Manager, Technical Consulting -Telecom/Comms domain (Salesforce Technical Architect exp mandatory) | [Apply](https://www.linkedin.com/jobs/view/4464335588) |
+| 2026-11-30 | Salesforce DevOps - Technical Architect | [Apply](https://www.linkedin.com/jobs/view/4469111734) |
+| 2026-11-30 | Manager, Technical Consulting | [Apply](https://www.linkedin.com/jobs/view/4477648206) |
+| 2026-11-30 | Technical Architect - Slack Exp mandatory | [Apply](https://www.linkedin.com/jobs/view/4490702175) |
+| 2026-11-30 | Salesforce Technical Architect | [Apply](https://www.linkedin.com/jobs/view/4415361762) |
+| 2026-11-30 | Customer Success Manager (Salesforce technical exp mandatory) | [Apply](https://www.linkedin.com/jobs/view/4438235190) |
+| 2026-11-30 | Salesforce Senior Technical Architect (CTA Aspirants) | [Apply](https://www.linkedin.com/jobs/view/4430456352) |
 | 2026-11-30 | Director, Technical Consulting (Salesforce Marketing Cloud) | [Apply](https://www.linkedin.com/jobs/view/4477689483) |
+| 2026-11-30 | Salesforce Technical Architect - B2B Commerce | [Apply](https://www.linkedin.com/jobs/view/4493909720) |
+| 2026-11-30 | Director, Solutions Builder (Builder Portfolio Leader) | [Apply](https://www.linkedin.com/jobs/view/4484746292) |
+| 2026-11-30 | Senior Technical Consultant - Loyalty Cloud | [Apply](https://www.linkedin.com/jobs/view/4491508714) |
+| 2026-11-30 | Customer Success Manager (Salesforce Commerce Cloud / Demandware exp mandatory) | [Apply](https://www.linkedin.com/jobs/view/4449499648) |
+| 2026-11-30 | Salesforce Technical Architect (Revenue Cloud Or Salesforce CPQ)/Healthcare/FINS | [Apply](https://www.linkedin.com/jobs/view/4366720808) |
+| 2026-11-30 | Salesforce Technical Manager ( Salesforce Technical Architect exp is Manadatory ) | [Apply](https://www.linkedin.com/jobs/view/4386780912) |
+| 2026-11-30 | Salesforce Technical Architect(Education cloud ) | [Apply](https://www.linkedin.com/jobs/view/4495817970) |
+| 2026-11-30 | Director, Technical Consulting (Salesforce Data & Marketing Cloud) | [Apply](https://www.linkedin.com/jobs/view/4408527938) |
+| 2026-11-30 | Director - Technical Consulting ( Financial Services Cloud /Revenue Cloud / Comms Cloud / Telecom ) | [Apply](https://www.linkedin.com/jobs/view/4478522767) |
 | 2026-11-30 | Senior Salesforce Technical Consultant – Life Sciences | [Apply](https://www.linkedin.com/jobs/view/4461745538) |
+| 2026-11-30 | Success Architect-Salesforce Field Service | [Apply](https://www.linkedin.com/jobs/view/4485321366) |
+| 2026-11-30 | Salesforce Solution Architect / Senior Solution Architect - Lifesciences | [Apply](https://www.linkedin.com/jobs/view/4446707860) |
+| 2026-11-30 | Customer Success Manager -Marketing Cloud | [Apply](https://www.linkedin.com/jobs/view/4461749722) |
+| 2026-11-30 | Manager, Technical Consulting- Slack | [Apply](https://www.linkedin.com/jobs/view/4484087535) |
 
 ## Salesforce - Gurgaon, Haryana, India
 | Date | Job Title | Link |
@@ -1653,34 +1887,33 @@ Senior Salesforce Developer (India) | [Apply](https://www.linkedin.com/jobs/view
 | 2026-12-16 | Named Account Executive - TTH, Aviation | [Apply](https://www.linkedin.com/jobs/view/4503224294) |
 | 2026-12-16 | Director, Technical Consulting (Data & AI) | [Apply](https://www.linkedin.com/jobs/view/4503065422) |
 | 2026-12-15 | Named Account Executive - Public Sector | [Apply](https://www.linkedin.com/jobs/view/4493666129) |
-| 2026-12-14 | Salesforce Health Cloud - Manager / Senior Manager | [Apply](https://www.linkedin.com/jobs/view/4501978710) |
 | 2026-12-14 | Territory Account Executive - Travel, Transportation & Hospitality | [Apply](https://www.linkedin.com/jobs/view/4502250258) |
 | 2026-12-14 | Manager/Senior Manager , Technical Consulting ,Revenue Cloud/Comms Cloud (Salesforce Exp mandatory) | [Apply](https://www.linkedin.com/jobs/view/4501993268) |
 | 2026-12-11 | Solution Builder (Technical Builder) | [Apply](https://www.linkedin.com/jobs/view/4501330849) |
-| 2026-12-11 | Solution Builder (Strategic Builder) | [Apply](https://www.linkedin.com/jobs/view/4501337324) |
+| 2026-12-11 | Senior Manager, Technical Consulting - Consumer goods | [Apply](https://www.linkedin.com/jobs/view/4501383193) |
 | 2026-12-11 | Director, Technical Consulting – Salesforce Principal Architect (Consumer Goods Domain) | [Apply](https://www.linkedin.com/jobs/view/4501379556) |
 | 2026-12-11 | Solutions Builder (Strategic Builder) | [Apply](https://www.linkedin.com/jobs/view/4479785697) |
-| 2026-12-11 | Senior Manager, Technical Consulting - Consumer goods | [Apply](https://www.linkedin.com/jobs/view/4501383193) |
+| 2026-12-11 | Solution Builder (Strategic Builder) | [Apply](https://www.linkedin.com/jobs/view/4501337324) |
 | 2026-12-09 | Director, Technical Consulting - FSC Cloud and Financial Services | [Apply](https://www.linkedin.com/jobs/view/4500250495) |
 | 2026-12-07 | Senior Salesforce Developer/Consultant (Health Cloud) | [Apply](https://www.linkedin.com/jobs/view/4499276344) |
 | 2026-12-01 | Senior Technical Consultant – Salesforce Health Cloud \| Healthcare Domain Experience Mandatory | [Apply](https://www.linkedin.com/jobs/view/4496757826) |
 | 2026-12-01 | Agentforce Technical Architect( Salesforce exp is a must) | [Apply](https://www.linkedin.com/jobs/view/4496715196) |
-| 2026-11-30 | Senior Technical Consultant - Revenue/Fins/Communications/Health Cloud | [Apply](https://www.linkedin.com/jobs/view/4472718962) |
-| 2026-11-30 | Director, Technical Consulting (Salesforce Marketing Cloud) | [Apply](https://www.linkedin.com/jobs/view/4477682747) |
-| 2026-11-30 | Customer Success Manager - Marketing Cloud | [Apply](https://www.linkedin.com/jobs/view/4479284359) |
-| 2026-11-30 | Territory Account Executive | [Apply](https://www.linkedin.com/jobs/view/4490734766) |
-| 2026-11-30 | Salesforce Technical Architect | [Apply](https://www.linkedin.com/jobs/view/4415358873) |
-| 2026-11-30 | Salesforce Technical Architect - (Life Sciences Industry exp mandate) | [Apply](https://www.linkedin.com/jobs/view/4446361544) |
 | 2026-11-30 | Senior Manager, Technical Consulting -Telecom/Comms domain (Salesforce Technical Architect exp mandatory) | [Apply](https://www.linkedin.com/jobs/view/4464337254) |
+| 2026-11-30 | Senior Technical Consultant - Revenue/Fins/Communications/Health Cloud | [Apply](https://www.linkedin.com/jobs/view/4489913912) |
+| 2026-11-30 | Salesforce Technical Architect - (Life Sciences Industry exp mandate) | [Apply](https://www.linkedin.com/jobs/view/4446361544) |
 | 2026-11-30 | Salesforce Senior Technical Architect (CTA Aspirants) | [Apply](https://www.linkedin.com/jobs/view/4430470134) |
+| 2026-11-30 | Salesforce Senior Technical Consultant (SF B2B Commerce Cloud exp mandatory) | [Apply](https://www.linkedin.com/jobs/view/4492009271) |
 | 2026-11-30 | Data Cloud/Data 360 Architect (MC experience also required) | [Apply](https://www.linkedin.com/jobs/view/4411381259) |
 | 2026-11-30 | Director, Solutions Builder (Builder Portfolio Leader) | [Apply](https://www.linkedin.com/jobs/view/4484749107) |
+| 2026-11-30 | Salesforce DevOps - Technical Architect | [Apply](https://www.linkedin.com/jobs/view/4469116627) |
+| 2026-11-30 | Salesforce Technical Architect(Education cloud ) | [Apply](https://www.linkedin.com/jobs/view/4495817975) |
+| 2026-11-30 | Salesforce Technical Architect - B2B Commerce | [Apply](https://www.linkedin.com/jobs/view/4493918402) |
 | 2026-11-30 | Director, Technical Consulting (Salesforce Data & Marketing Cloud) | [Apply](https://www.linkedin.com/jobs/view/4440031436) |
 | 2026-11-30 | Salesforce Technical Architect-Healthcare Domain (SF Tech Arch exp mandatory) | [Apply](https://www.linkedin.com/jobs/view/4491496206) |
-| 2026-11-30 | Salesforce DevOps - Technical Architect | [Apply](https://www.linkedin.com/jobs/view/4469116627) |
-| 2026-11-30 | Salesforce Technical Architect - B2B Commerce | [Apply](https://www.linkedin.com/jobs/view/4493918402) |
-| 2026-11-30 | Salesforce Technical Architect(Education cloud ) | [Apply](https://www.linkedin.com/jobs/view/4495817975) |
-| 2026-11-30 | Salesforce Senior Technical Consultant (SF B2B Commerce Cloud exp mandatory) | [Apply](https://www.linkedin.com/jobs/view/4492009271) |
+| 2026-11-30 | Director, Technical Consulting (Salesforce Marketing Cloud) | [Apply](https://www.linkedin.com/jobs/view/4477682747) |
+| 2026-11-30 | Territory Account Executive | [Apply](https://www.linkedin.com/jobs/view/4490734766) |
+| 2026-11-30 | Salesforce Technical Architect | [Apply](https://www.linkedin.com/jobs/view/4415358873) |
+| 2026-11-30 | Customer Success Manager - Marketing Cloud | [Apply](https://www.linkedin.com/jobs/view/4479284359) |
 
 ## Salesforce - Hyderabad, Telangana, India
 | Date | Job Title | Link |
@@ -1688,40 +1921,46 @@ Senior Salesforce Developer (India) | [Apply](https://www.linkedin.com/jobs/view
 | 2026-12-16 | Director, Technical Consulting (Data & AI) | [Apply](https://www.linkedin.com/jobs/view/4503054809) |
 | 2026-12-16 | Technical Architect/Senior Technical Architect (Revenue/CPQ) | [Apply](https://www.linkedin.com/jobs/view/4478519848) |
 | 2026-12-15 | Manager Technical Consulting (Salesforce Financial Services) | [Apply](https://www.linkedin.com/jobs/view/4502646142) |
-| 2026-12-14 | Manager/Senior Manager , Technical Consulting ,Revenue Cloud/Comms Cloud (Salesforce Exp mandatory) | [Apply](https://www.linkedin.com/jobs/view/4501982604) |
-| 2026-12-14 | Technical Architect - Communication Cloud | [Apply](https://www.linkedin.com/jobs/view/4501977747) |
 | 2026-12-14 | Salesforce Technical Architect (FSC Cloud exp mandatory) | [Apply](https://www.linkedin.com/jobs/view/4501986476) |
+| 2026-12-14 | Technical Architect - Communication Cloud | [Apply](https://www.linkedin.com/jobs/view/4501977747) |
+| 2026-12-14 | Salesforce Technical Architect - Consumer Goods | [Apply](https://www.linkedin.com/jobs/view/4501993271) |
+| 2026-12-14 | Manager/Senior Manager , Technical Consulting ,Revenue Cloud/Comms Cloud (Salesforce Exp mandatory) | [Apply](https://www.linkedin.com/jobs/view/4501982604) |
 | 2026-12-11 | Director, Technical Consulting – Salesforce Principal Architect (Consumer Goods Domain) | [Apply](https://www.linkedin.com/jobs/view/4501384135) |
 | 2026-12-09 | Director, Technical Consulting - FSC Cloud and Financial Services | [Apply](https://www.linkedin.com/jobs/view/4500257223) |
+| 2026-12-08 | Sales Compensation Associate Analyst | [Apply](https://www.linkedin.com/jobs/view/4490680275) |
 | 2026-12-07 | Senior Salesforce Developer/Consultant (Health Cloud) | [Apply](https://www.linkedin.com/jobs/view/4499268610) |
 | 2026-12-06 | Director, Growth Multiplier (Salesforce Practice) | [Apply](https://www.linkedin.com/jobs/view/4498983224) |
 | 2026-12-03 | Salesforce Technical Architect - FSC Cloud / Health Cloud | [Apply](https://www.linkedin.com/jobs/view/4368178548) |
 | 2026-12-02 | Product Management Director, AI SRE and Event Intelligence | [Apply](https://www.linkedin.com/jobs/view/4497669636) |
 | 2026-12-01 | Senior Technical Consultant – Salesforce Health Cloud \| Healthcare Domain Experience Mandatory | [Apply](https://www.linkedin.com/jobs/view/4496765574) |
 | 2026-12-01 | Agentforce Technical Architect( Salesforce exp is a must) | [Apply](https://www.linkedin.com/jobs/view/4496712234) |
-| 2026-11-30 | Salesforce Technical Architect - (Life Sciences Industry exp mandate) | [Apply](https://www.linkedin.com/jobs/view/4446364507) |
-| 2026-11-30 | Salesforce Solution Architect / Senior Solution Architect - Lifesciences | [Apply](https://www.linkedin.com/jobs/view/4446708912) |
+| 2026-11-30 | Salesforce Technical Architect | [Apply](https://www.linkedin.com/jobs/view/4415375138) |
+| 2026-11-30 | Salesforce Technical Architect - B2B Commerce | [Apply](https://www.linkedin.com/jobs/view/4493915467) |
+| 2026-11-30 | Salesforce Senior Technical Consultant (SF B2B Commerce Cloud exp mandatory) | [Apply](https://www.linkedin.com/jobs/view/4492006382) |
+| 2026-11-30 | Senior Technical Consultant | [Apply](https://www.linkedin.com/jobs/view/4473729177) |
+| 2026-11-30 | Technical Architect — Tableau Next | [Apply](https://www.linkedin.com/jobs/view/4484078746) |
+| 2026-11-30 | Director, Technical Consulting (Salesforce Data & Marketing Cloud) | [Apply](https://www.linkedin.com/jobs/view/4408544087) |
 | 2026-11-30 | Senior Technical Consultant -Migration-Marketing Cloud | [Apply](https://www.linkedin.com/jobs/view/4477808179) |
-| 2026-11-30 | Senior Salesforce Technical Architect - Life Sciences | [Apply](https://www.linkedin.com/jobs/view/4448970404) |
+| 2026-11-30 | Senior Technical Consultant - Revenue/Fins/Communications/Health Cloud | [Apply](https://www.linkedin.com/jobs/view/4472734299) |
+| 2026-11-30 | Salesforce Solution Architect / Senior Solution Architect - Lifesciences | [Apply](https://www.linkedin.com/jobs/view/4446708912) |
+| 2026-11-30 | Director, Technical Consulting (Salesforce Marketing Cloud) | [Apply](https://www.linkedin.com/jobs/view/4477683752) |
+| 2026-11-30 | LMTS - Lead AI/ML Engineer (LLM Post-Training) | [Apply](https://www.linkedin.com/jobs/view/4490599360) |
+| 2026-11-30 | Customer Success Manager -Marketing Cloud | [Apply](https://www.linkedin.com/jobs/view/4461739847) |
+| 2026-11-30 | Salesforce Technical Architect- Automotive Cloud | [Apply](https://www.linkedin.com/jobs/view/4489436701) |
 | 2026-11-30 | Salesforce Technical Architect-Healthcare Domain (SF Tech Arch exp mandatory) | [Apply](https://www.linkedin.com/jobs/view/4491488549) |
 | 2026-11-30 | Salesforce Technical Architect(Education cloud ) | [Apply](https://www.linkedin.com/jobs/view/4495819856) |
-| 2026-11-30 | Senior Manager, Technical Consulting -Telecom/Comms domain (Salesforce Technical Architect exp mandatory) | [Apply](https://www.linkedin.com/jobs/view/4464335586) |
 | 2026-11-30 | Success Architect-Salesforce Field Service | [Apply](https://www.linkedin.com/jobs/view/4485330004) |
-| 2026-11-30 | Customer Success Manager -Marketing Cloud | [Apply](https://www.linkedin.com/jobs/view/4461739847) |
-| 2026-11-30 | Senior Salesforce Technical Consultant – Life Sciences | [Apply](https://www.linkedin.com/jobs/view/4461745534) |
-| 2026-11-30 | Senior Technical Consultant | [Apply](https://www.linkedin.com/jobs/view/4473729177) |
-| 2026-11-30 | Director, Technical Consulting (Salesforce Marketing Cloud) | [Apply](https://www.linkedin.com/jobs/view/4477683752) |
-| 2026-11-30 | Salesforce Senior Technical Architect (CTA Aspirants) | [Apply](https://www.linkedin.com/jobs/view/4430463209) |
-| 2026-11-30 | Salesforce Technical Manager ( Salesforce Technical Architect exp is Manadatory ) | [Apply](https://www.linkedin.com/jobs/view/4386900147) |
-| 2026-11-30 | Salesforce Senior Technical Consultant (SF B2B Commerce Cloud exp mandatory) | [Apply](https://www.linkedin.com/jobs/view/4492006382) |
-| 2026-11-30 | Director, Technical Consulting (Salesforce Data & Marketing Cloud) | [Apply](https://www.linkedin.com/jobs/view/4408544087) |
-| 2026-11-30 | Customer Success Manager (Salesforce technical exp mandatory) | [Apply](https://www.linkedin.com/jobs/view/4438231255) |
-| 2026-11-30 | Salesforce Technical Architect (Revenue Cloud Or Salesforce CPQ)/Healthcare/FINS | [Apply](https://www.linkedin.com/jobs/view/4366718852) |
-| 2026-11-30 | Customer Success Manager (Salesforce Commerce Cloud / Demandware exp mandatory) | [Apply](https://www.linkedin.com/jobs/view/4449499654) |
-| 2026-11-30 | Salesforce Technical Architect - B2B Commerce | [Apply](https://www.linkedin.com/jobs/view/4493915467) |
+| 2026-11-30 | Senior Manager, Technical Consulting -Telecom/Comms domain (Salesforce Technical Architect exp mandatory) | [Apply](https://www.linkedin.com/jobs/view/4464335586) |
 | 2026-11-30 | Salesforce Success Architect - AMER Shifts (Salesforce Exp is mandatory) | [Apply](https://www.linkedin.com/jobs/view/4449632000) |
-| 2026-11-30 | Salesforce Technical Architect | [Apply](https://www.linkedin.com/jobs/view/4415375138) |
+| 2026-11-30 | Senior Salesforce Technical Architect - Life Sciences | [Apply](https://www.linkedin.com/jobs/view/4448970404) |
 | 2026-11-30 | Salesforce DevOps - Technical Architect | [Apply](https://www.linkedin.com/jobs/view/4469116628) |
+| 2026-11-30 | Salesforce Technical Architect (Revenue Cloud Or Salesforce CPQ)/Healthcare/FINS | [Apply](https://www.linkedin.com/jobs/view/4366718852) |
+| 2026-11-30 | Customer Success Manager (Salesforce technical exp mandatory) | [Apply](https://www.linkedin.com/jobs/view/4438231255) |
+| 2026-11-30 | Salesforce Senior Technical Architect (CTA Aspirants) | [Apply](https://www.linkedin.com/jobs/view/4430463209) |
+| 2026-11-30 | Customer Success Manager (Salesforce Commerce Cloud / Demandware exp mandatory) | [Apply](https://www.linkedin.com/jobs/view/4449499654) |
+| 2026-11-30 | Senior Salesforce Technical Consultant – Life Sciences | [Apply](https://www.linkedin.com/jobs/view/4461745534) |
+| 2026-11-30 | Salesforce Technical Manager ( Salesforce Technical Architect exp is Manadatory ) | [Apply](https://www.linkedin.com/jobs/view/4386900147) |
+| 2026-11-30 | Data Cloud/Data 360 Architect (MC experience also required) | [Apply](https://www.linkedin.com/jobs/view/4369447135) |
 
 ## Salesforce - Jaipur, Rajasthan, India
 | Date | Job Title | Link |
@@ -1736,29 +1975,28 @@ Senior Salesforce Developer (India) | [Apply](https://www.linkedin.com/jobs/view
 ## Salesforce - Mumbai, Maharashtra, India
 | Date | Job Title | Link |
 |---|---|---|
-| 2026-12-14 | Solution Builder (Technical Builder) _ MUM | [Apply](https://www.linkedin.com/jobs/view/4501942509) |
 | 2026-12-14 | Solution Builder (Strategic Builder)_MUM | [Apply](https://www.linkedin.com/jobs/view/4501944423) |
+| 2026-12-14 | Solution Builder (Technical Builder) _ MUM | [Apply](https://www.linkedin.com/jobs/view/4501942509) |
 | 2026-12-14 | Technical Architect - Communication Cloud | [Apply](https://www.linkedin.com/jobs/view/4501979672) |
-| 2026-12-11 | Senior Manager, Technical Consulting - Consumer goods | [Apply](https://www.linkedin.com/jobs/view/4501386035) |
 | 2026-12-11 | Director, Technical Consulting – Salesforce Principal Architect (Consumer Goods Domain) | [Apply](https://www.linkedin.com/jobs/view/4501366923) |
+| 2026-12-11 | Senior Manager, Technical Consulting - Consumer goods | [Apply](https://www.linkedin.com/jobs/view/4501386035) |
 | 2026-12-03 | Distinguished, Enterprise Architect | [Apply](https://www.linkedin.com/jobs/view/4498171894) |
 | 2026-12-03 | Solutions Builder (Strategic Builder) | [Apply](https://www.linkedin.com/jobs/view/4498188060) |
-| 2026-11-30 | Agentforce and Data360 Consumption Lead | [Apply](https://www.linkedin.com/jobs/view/4494615259) |
-| 2026-11-30 | Named Account Executive - Automotive Industry | [Apply](https://www.linkedin.com/jobs/view/4453117703) |
-| 2026-11-30 | Cloud Account Executive - Marketing cloud, BFSI | [Apply](https://www.linkedin.com/jobs/view/4496332329) |
-| 2026-11-30 | Director, Solutions Builder (Builder Portfolio Leader) | [Apply](https://www.linkedin.com/jobs/view/4484737760) |
-| 2026-11-30 | Salesforce Technical Architect(Education cloud ) | [Apply](https://www.linkedin.com/jobs/view/4495836306) |
-| 2026-11-30 | Salesforce Technical Architect | [Apply](https://www.linkedin.com/jobs/view/4452456346) |
-| 2026-11-30 | Salesforce DevOps - Technical Architect | [Apply](https://www.linkedin.com/jobs/view/4469115678) |
-| 2026-11-30 | Salesforce Technical Architect - B2B Commerce | [Apply](https://www.linkedin.com/jobs/view/4493914595) |
-| 2026-11-30 | Customer Success Manager - Marketing Cloud | [Apply](https://www.linkedin.com/jobs/view/4479282326) |
+| 2026-11-30 | Salesforce Technical Architect | [Apply](https://www.linkedin.com/jobs/view/4415364709) |
+| 2026-11-30 | Territory Account Executive | [Apply](https://www.linkedin.com/jobs/view/4490739436) |
 | 2026-11-30 | Principal, Account Solution Engineer - IT/ITES | [Apply](https://www.linkedin.com/jobs/view/4426336335) |
 | 2026-11-30 | Salesforce Senior Technical Architect (CTA Aspirants) | [Apply](https://www.linkedin.com/jobs/view/4430460246) |
+| 2026-11-30 | Customer Success Manager - Marketing Cloud | [Apply](https://www.linkedin.com/jobs/view/4479282326) |
+| 2026-11-30 | Salesforce DevOps - Technical Architect | [Apply](https://www.linkedin.com/jobs/view/4469115678) |
+| 2026-11-30 | Agentforce and Data360 Consumption Lead | [Apply](https://www.linkedin.com/jobs/view/4494615259) |
+| 2026-11-30 | Salesforce Technical Architect(Education cloud ) | [Apply](https://www.linkedin.com/jobs/view/4495836306) |
 | 2026-11-30 | Director, Technical Consulting (Salesforce Data & Marketing Cloud) | [Apply](https://www.linkedin.com/jobs/view/4457083498) |
+| 2026-11-30 | Director, Solutions Builder (Builder Portfolio Leader) | [Apply](https://www.linkedin.com/jobs/view/4484737760) |
+| 2026-11-30 | Named Account Executive - Public Sector | [Apply](https://www.linkedin.com/jobs/view/4491502514) |
+| 2026-11-30 | Salesforce Technical Architect - B2B Commerce | [Apply](https://www.linkedin.com/jobs/view/4493914595) |
+| 2026-11-30 | Cloud Account Executive - Marketing cloud, BFSI | [Apply](https://www.linkedin.com/jobs/view/4496332329) |
 | 2026-11-30 | Territory Account Executive - Healthcare & Realestate | [Apply](https://www.linkedin.com/jobs/view/4489444443) |
 | 2026-11-30 | Director, Technical Consulting (Salesforce Marketing Cloud) | [Apply](https://www.linkedin.com/jobs/view/4477683760) |
-| 2026-11-30 | Territory Account Executive | [Apply](https://www.linkedin.com/jobs/view/4490739436) |
-| 2026-11-30 | Named Account Executive - Public Sector | [Apply](https://www.linkedin.com/jobs/view/4491502514) |
 | 2026-11-30 | Data Cloud/Data 360 Architect (MC experience also required) | [Apply](https://www.linkedin.com/jobs/view/4411377535) |
 
 ## Salesforce - Pune City, Maharashtra, India
@@ -1766,26 +2004,37 @@ Senior Salesforce Developer (India) | [Apply](https://www.linkedin.com/jobs/view
 |---|---|---|
 | 2026-12-17 | Technical Architect/Senior Technical Architect (Revenue/CPQ) | [Apply](https://www.linkedin.com/jobs/view/4478523770) |
 | 2026-12-16 | Director, Technical Consulting (Data & AI) | [Apply](https://www.linkedin.com/jobs/view/4503054807) |
-| 2026-12-14 | Technical Architect - Communication Cloud | [Apply](https://www.linkedin.com/jobs/view/4501992299) |
 | 2026-12-14 | Manager/Senior Manager , Technical Consulting ,Revenue Cloud/Comms Cloud (Salesforce Exp mandatory) | [Apply](https://www.linkedin.com/jobs/view/4501972907) |
+| 2026-12-14 | Technical Architect - Communication Cloud | [Apply](https://www.linkedin.com/jobs/view/4501992299) |
+| 2026-12-11 | Senior Manager, Technical Consulting - Consumer goods | [Apply](https://www.linkedin.com/jobs/view/4501367778) |
 | 2026-12-11 | Director, Technical Consulting – Salesforce Principal Architect (Consumer Goods Domain) | [Apply](https://www.linkedin.com/jobs/view/4501377667) |
 | 2026-12-07 | Senior Salesforce Developer/Consultant (Health Cloud) | [Apply](https://www.linkedin.com/jobs/view/4499274466) |
 | 2026-12-01 | Senior Technical Consultant – Salesforce Health Cloud \| Healthcare Domain Experience Mandatory | [Apply](https://www.linkedin.com/jobs/view/4496767500) |
 | 2026-12-01 | Agentforce Technical Architect( Salesforce exp is a must) | [Apply](https://www.linkedin.com/jobs/view/4496714248) |
-| 2026-11-30 | Senior Technical Consultant - Revenue/Fins/Communications/Health Cloud | [Apply](https://www.linkedin.com/jobs/view/4489927262) |
-| 2026-11-30 | Senior Manager, Technical Consulting -Telecom/Comms domain (Salesforce Technical Architect exp mandatory) | [Apply](https://www.linkedin.com/jobs/view/4464347060) |
-| 2026-11-30 | Salesforce Technical Architect(Education cloud ) | [Apply](https://www.linkedin.com/jobs/view/4495832336) |
-| 2026-11-30 | Salesforce Technical Architect - (Life Sciences Industry exp mandate) | [Apply](https://www.linkedin.com/jobs/view/4446355710) |
-| 2026-11-30 | Salesforce Technical Architect-Healthcare Domain (SF Tech Arch exp mandatory) | [Apply](https://www.linkedin.com/jobs/view/4491480730) |
-| 2026-11-30 | Director, Technical Consulting (Salesforce Data & Marketing Cloud) | [Apply](https://www.linkedin.com/jobs/view/4440023953) |
-| 2026-11-30 | Salesforce Senior Technical Architect (CTA Aspirants) | [Apply](https://www.linkedin.com/jobs/view/4430458346) |
-| 2026-11-30 | Salesforce DevOps - Technical Architect | [Apply](https://www.linkedin.com/jobs/view/4469113676) |
-| 2026-11-30 | Salesforce Senior Technical Consultant (SF B2B Commerce Cloud exp mandatory) | [Apply](https://www.linkedin.com/jobs/view/4491790987) |
-| 2026-11-30 | Salesforce Technical Architect - B2B Commerce | [Apply](https://www.linkedin.com/jobs/view/4493924271) |
 | 2026-11-30 | Salesforce Technical Manager ( Salesforce Technical Architect exp is Manadatory ) | [Apply](https://www.linkedin.com/jobs/view/4386794279) |
-| 2026-11-30 | Director, Technical Consulting (Salesforce Marketing Cloud) | [Apply](https://www.linkedin.com/jobs/view/4477686652) |
+| 2026-11-30 | Salesforce Senior Technical Consultant (SF B2B Commerce Cloud exp mandatory) | [Apply](https://www.linkedin.com/jobs/view/4491790987) |
+| 2026-11-30 | Salesforce DevOps - Technical Architect | [Apply](https://www.linkedin.com/jobs/view/4469113676) |
 | 2026-11-30 | Salesforce Technical Architect | [Apply](https://www.linkedin.com/jobs/view/4415363712) |
+| 2026-11-30 | Salesforce Technical Architect - B2B Commerce | [Apply](https://www.linkedin.com/jobs/view/4493924271) |
+| 2026-11-30 | Director, Technical Consulting (Salesforce Marketing Cloud) | [Apply](https://www.linkedin.com/jobs/view/4477686652) |
+| 2026-11-30 | Salesforce Technical Architect-Healthcare Domain (SF Tech Arch exp mandatory) | [Apply](https://www.linkedin.com/jobs/view/4491480730) |
 | 2026-11-30 | Data Cloud/Data 360 Architect (MC experience also required) | [Apply](https://www.linkedin.com/jobs/view/4386797323) |
+| 2026-11-30 | Salesforce Technical Architect(Education cloud ) | [Apply](https://www.linkedin.com/jobs/view/4495832336) |
+| 2026-11-30 | Senior Manager, Technical Consulting -Telecom/Comms domain (Salesforce Technical Architect exp mandatory) | [Apply](https://www.linkedin.com/jobs/view/4464347060) |
+| 2026-11-30 | Salesforce Technical Architect - (Life Sciences Industry exp mandate) | [Apply](https://www.linkedin.com/jobs/view/4446355710) |
+| 2026-11-30 | Salesforce Senior Technical Architect (CTA Aspirants) | [Apply](https://www.linkedin.com/jobs/view/4430458346) |
+| 2026-11-30 | Senior Technical Consultant - Revenue/Fins/Communications/Health Cloud | [Apply](https://www.linkedin.com/jobs/view/4489927262) |
+| 2026-11-30 | Director, Technical Consulting (Salesforce Data & Marketing Cloud) | [Apply](https://www.linkedin.com/jobs/view/4440023953) |
+
+## Samsara - Bengaluru, Karnataka, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-01 | [Evergreen] Technical Account Manager | [Apply](https://www.linkedin.com/jobs/view/4496597464) |
+
+## Sanas - Bengaluru, Karnataka, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-11-18 | Revenue Operations Specialist, CRM & Deal Operations | [Apply](https://www.linkedin.com/jobs/view/4491494876) |
 
 ## Sanofi - Hyderabad, Telangana, India
 | Date | Job Title | Link |
@@ -1798,15 +2047,36 @@ Senior Salesforce Developer (India) | [Apply](https://www.linkedin.com/jobs/view
 | 2026-12-09 | Lead, Application Engineer | [Apply](https://www.linkedin.com/jobs/view/4499079241) |
 | 2026-11-24 | Senior, ServiceNow Developer | [Apply](https://www.linkedin.com/jobs/view/4494380069) |
 
+## Securonix - Bengaluru, Karnataka, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-10-05 | SIEM Engineer I | [Apply](https://www.linkedin.com/jobs/view/4475568683) |
+
 ## Selah Digital - Bengaluru, Karnataka, India
 | Date | Job Title | Link |
 |---|---|---|
 | 2026-12-06 | Salesforce Developer (Night Shift) | [Apply](https://www.linkedin.com/jobs/view/4502138422) |
 
+## Sellcraft Global Technology Solutions - Pune District, Maharashtra, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-17 | ServiceNow Architect | [Apply](https://www.linkedin.com/jobs/view/4503419951) |
+
+## Serrala - Pune District, Maharashtra, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-03 | CRM Application Engineer - 3298 | [Apply](https://www.linkedin.com/jobs/view/4498101897) |
+
 ## ServiceIO Consultancy Services - Greater Kolkata Area
 | Date | Job Title | Link |
 |---|---|---|
 | 2025-09-24 | ServiceNow Sr. Developer - ITSM, CSM | [Apply](https://www.linkedin.com/jobs/view/4304520193) |
+| 2025-09-24 | ServiceNow Developer - ITSM, CSM | [Apply](https://www.linkedin.com/jobs/view/4304526098) |
+
+## ServiceNow - Bangalore Rural, Karnataka, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-03 | Senior Solution Sales Executive | [Apply](https://www.linkedin.com/jobs/view/4498160875) |
 
 ## ServiceNow - Mumbai Metropolitan Region
 | Date | Job Title | Link |
@@ -1820,15 +2090,20 @@ Senior Salesforce Developer (India) | [Apply](https://www.linkedin.com/jobs/view
 |---|---|---|
 | 2026-12-03 | Key Account Director - CRM | [Apply](https://www.linkedin.com/jobs/view/4498178380) |
 
-## ServiceTitan - Bengaluru, Karnataka, India
-| Date | Job Title | Link |
-|---|---|---|
-| 2026-12-02 | Senior Salesforce Developer | [Apply](https://www.linkedin.com/jobs/view/4495139884) |
-
 ## Siemens - Pune City, Maharashtra, India
 | Date | Job Title | Link |
 |---|---|---|
 | 2026-12-10 | Salesforce Center of Excellence Architect | [Apply](https://www.linkedin.com/jobs/view/4481516099) |
+
+## Sierra Cloud - Pune City, Maharashtra, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-05-12 | Salesforce Revenue Cloud Developer | [Apply](https://www.linkedin.com/jobs/view/4410104957) |
+
+## Signant Health - Hyderabad, Telangana, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-11-28 | Senior AI Business Automation Engineer (Dot Compliance) - Technology IT | [Apply](https://www.linkedin.com/jobs/view/4462436343) |
 
 ## SipraHub - Greater Kolkata Area
 | Date | Job Title | Link |
@@ -1840,31 +2115,40 @@ Senior Salesforce Developer (India) | [Apply](https://www.linkedin.com/jobs/view
 |---|---|---|
 | 2026-12-17 | Senior Software Engineer (Salesforce) | [Apply](https://www.linkedin.com/jobs/view/4493487661) |
 
-## Slipstream Life Sciences - Bengaluru East, Karnataka, India
+## SkyTrainings - Chennai, Tamil Nadu, India
 | Date | Job Title | Link |
 |---|---|---|
-| 2026-10-08 | Mulesoft Developer or Architect - Remote, India | [Apply](https://www.linkedin.com/jobs/view/4485468864) |
+| 2026-10-09 | Snowflake Developer | [Apply](https://www.linkedin.com/jobs/view/4476287216) |
+
+## Skyleaf Consultants LLP - Gurugram, Haryana, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-17 | Data Engineer | [Apply](https://www.linkedin.com/jobs/view/4503493082) |
 
 ## Slipstream Life Sciences - Greater Kolkata Area
 | Date | Job Title | Link |
 |---|---|---|
 | 2026-07-06 | Salesforce Developer-Patient services | [Apply](https://www.linkedin.com/jobs/view/4447405071) |
 
-## Smith+Nephew - Pune District, Maharashtra, India
-| Date | Job Title | Link |
-|---|---|---|
-| 2026-12-14 | Senior Pricing Data Analyst | [Apply](https://www.linkedin.com/jobs/view/4500955492) |
-
 ## Snapscale - Greater Kolkata Area
 | Date | Job Title | Link |
 |---|---|---|
-| 2026-07-22 | Senior Salesforce Admin (India- Remote) | [Apply](https://www.linkedin.com/jobs/view/4443960274) |
 | 2026-05-29 | Senior Salesforce Administrator (Remote- India) | [Apply](https://www.linkedin.com/jobs/view/4421261588) |
+
+## Snowflake - Pune Division, Maharashtra, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-14 | Lead Forward Deployed Engineer | [Apply](https://www.linkedin.com/jobs/view/4501965279) |
 
 ## Sodexo - Mumbai, Maharashtra, India
 | Date | Job Title | Link |
 |---|---|---|
 | 2026-11-24 | Lead Application Developer - Salesforce | [Apply](https://www.linkedin.com/jobs/view/4493012090) |
+
+## Solvd, Inc. - Pune Division, Maharashtra, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-10-02 | Snowflake Data Architect | [Apply](https://www.linkedin.com/jobs/view/4474776450) |
 
 ## Solytics Partners - Pune City, Maharashtra, India
 | Date | Job Title | Link |
@@ -1881,6 +2165,12 @@ Senior Salesforce Developer (India) | [Apply](https://www.linkedin.com/jobs/view
 |---|---|---|
 | 2026-12-14 | Salesforce CPQ Lead | [Apply](https://www.linkedin.com/jobs/view/4501969031) |
 | 2026-12-08 | Salesforce Technical Lead | [Apply](https://www.linkedin.com/jobs/view/4500017746) |
+| 2026-09-11 | SF Architect | [Apply](https://www.linkedin.com/jobs/view/4466340803) |
+
+## Sopra Steria - Chennai, Tamil Nadu, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-11-25 | Salesforce Sr. Technical Lead | [Apply](https://www.linkedin.com/jobs/view/4484928906) |
 
 ## Sopra Steria - Noida, Uttar Pradesh, India
 | Date | Job Title | Link |
@@ -1888,10 +2178,10 @@ Senior Salesforce Developer (India) | [Apply](https://www.linkedin.com/jobs/view
 | 2026-12-07 | ServiceNow Developer Module Lead | [Apply](https://www.linkedin.com/jobs/view/4494621138) |
 | 2026-12-04 | ServiceNow Developer Technical Lead | [Apply](https://www.linkedin.com/jobs/view/4492906488) |
 
-## Sovos - Navi Mumbai, Maharashtra, India
+## SourcingXPress - Bengaluru, Karnataka, India
 | Date | Job Title | Link |
 |---|---|---|
-| 2026-12-08 | Senior Service Cloud Developer | [Apply](https://www.linkedin.com/jobs/view/4490689440) |
+| 2026-10-21 | Solution Architect | [Apply](https://www.linkedin.com/jobs/view/4479573722) |
 
 ## Spydra - Bangalore Rural, Karnataka, India
 | Date | Job Title | Link |
@@ -1904,10 +2194,11 @@ Senior Salesforce Developer (India) | [Apply](https://www.linkedin.com/jobs/view
 | 2026-12-18 | Salesforce BAU Support Analyst, Team Lead | [Apply](https://www.linkedin.com/jobs/view/4502662155) |
 | 2026-11-05 | Salesforce Data Analyst / Data Governance Analyst, Team Lead | [Apply](https://www.linkedin.com/jobs/view/4482728371) |
 
-## Stefanini North America and APAC - Pune Division, Maharashtra, India
+## Stripe - Bengaluru, Karnataka, India
 | Date | Job Title | Link |
 |---|---|---|
-| 2026-12-17 | Salesforce Developer- Mid level | [Apply](https://www.linkedin.com/jobs/view/4468534462) |
+| 2026-12-06 | Software Engineer, New Grad | [Apply](https://www.linkedin.com/jobs/view/4484442637) |
+| 2026-11-16 | Staff Engineer, Support Experiences | [Apply](https://www.linkedin.com/jobs/view/4465312874) |
 
 ## SuccessMetrics Corp - Puducherry, Puducherry, India
 | Date | Job Title | Link |
@@ -1917,22 +2208,32 @@ Senior Salesforce Developer (India) | [Apply](https://www.linkedin.com/jobs/view
 ## Sulzer - Pune Division, Maharashtra, India
 | Date | Job Title | Link |
 |---|---|---|
-| 2026-11-27 | Global Business Process Analyst - Global Commercial | [Apply](https://www.linkedin.com/jobs/view/4451692730) |
+| 2026-11-30 | Salesforce Developer | [Apply](https://www.linkedin.com/jobs/view/4495989284) |
 
 ## Superdrive India - New Delhi, Delhi, India
 | Date | Job Title | Link |
 |---|---|---|
 | 2026-12-02 | Sr. Salesforce Marketing Cloud Developer | [Apply](https://www.linkedin.com/jobs/view/4497283830) |
 
-## TEKNIKOZ - Delhi, India
+## Syncron - Hyderabad, Telangana, India
 | Date | Job Title | Link |
 |---|---|---|
-| 2026-12-18 | Salesforce Field Service Lightning (FSL) Architect | [Apply](https://www.linkedin.com/jobs/view/4502501463) |
+| 2026-12-19 | Revenue Operations CRM Manager | [Apply](https://www.linkedin.com/jobs/view/4485822991) |
 
 ## TELUS Digital - Noida, Uttar Pradesh, India
 | Date | Job Title | Link |
 |---|---|---|
 | 2026-12-18 | Applications Development Module Lead | [Apply](https://www.linkedin.com/jobs/view/4495055140) |
+
+## TIAA - Pune Division, Maharashtra, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-06 | Associate cloud implementation (Salesforce) | [Apply](https://www.linkedin.com/jobs/view/4456222021) |
+
+## TMUS Global Solutions - Hyderabad, Telangana, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-03 | Engineer, Software- Salesforce [T500-31265] | [Apply](https://www.linkedin.com/jobs/view/4498122865) |
 
 ## Talent Toppers - Mumbai, Maharashtra, India
 | Date | Job Title | Link |
@@ -1949,11 +2250,10 @@ Senior Salesforce Developer (India) | [Apply](https://www.linkedin.com/jobs/view
 |---|---|---|
 | 2026-12-17 | Senior Sales Operations Analyst (Based in Mumbai) | [Apply](https://www.linkedin.com/jobs/view/4486393990) |
 
-## Team Geek Solutions - Pune Division, Maharashtra, India
+## TeamViewer - Mumbai Metropolitan Region
 | Date | Job Title | Link |
 |---|---|---|
-| 2026-12-19 | Senior Salesforce Developer - Agentforce | [Apply](https://www.linkedin.com/jobs/view/4504303176) |
-| 2026-12-16 | Senior Salesforce Developer | [Apply](https://www.linkedin.com/jobs/view/4502138080) |
+| 2026-12-11 | Application Engineer, IT Commercial Platforms | [Apply](https://www.linkedin.com/jobs/view/4492911586) |
 
 ## Tech @ Cloud Analogy - Lucknow, Uttar Pradesh, India
 | Date | Job Title | Link |
@@ -1988,15 +2288,36 @@ Senior Salesforce Developer (India) | [Apply](https://www.linkedin.com/jobs/view
 |---|---|---|
 | 2026-12-17 | Senior Salesforce Developer | [Apply](https://www.linkedin.com/jobs/view/4502472935) |
 
+## The Commerce Team Global - Ghaziabad, Uttar Pradesh, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-11-06 | Business Development Manager | [Apply](https://www.linkedin.com/jobs/view/4488101259) |
+
 ## The Depository Trust & Clearing Corporation (DTCC) - Hyderabad, Telangana, India
 | Date | Job Title | Link |
 |---|---|---|
+| 2026-12-19 | Software Engineer -  Snowflake Developer | [Apply](https://www.linkedin.com/jobs/view/4471499152) |
 | 2026-12-11 | Lead Business Intelligence Engineer (Observability Engineer - Splunk / Grafana) | [Apply](https://www.linkedin.com/jobs/view/4492942573) |
+
+## ThreatXIntel - Chennai, Tamil Nadu, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-19 | Oracle CPQ Developer / Support Engineer | [Apply](https://www.linkedin.com/jobs/view/4503362639) |
 
 ## Toast - Bangalore Rural, Karnataka, India
 | Date | Job Title | Link |
 |---|---|---|
 | 2026-12-15 | Lead Salesforce Developer | [Apply](https://www.linkedin.com/jobs/view/4398810672) |
+
+## Trantor - India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-08 | Program Manager cum Scrum Master | [Apply](https://www.linkedin.com/jobs/view/4497406234) |
+
+## Trantor - Noida, Uttar Pradesh, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-08 | Program Manager | [Apply](https://www.linkedin.com/jobs/view/4499002449) |
 
 ## Trimble Inc. - Chennai, Tamil Nadu, India
 | Date | Job Title | Link |
@@ -2011,18 +2332,21 @@ Senior Salesforce Developer (India) | [Apply](https://www.linkedin.com/jobs/view
 ## UPS - Chennai, Tamil Nadu, India
 | Date | Job Title | Link |
 |---|---|---|
-| 2026-12-09 | Sr. Applications Developer (Salesforce - Chennai) | [Apply](https://www.linkedin.com/jobs/view/4255711795) |
+| 2026-12-09 | Sr. Applications Developer (Salesforce - Chennai) | [Apply](https://www.linkedin.com/jobs/view/4255719034) |
+| 2026-12-09 | Sr. Applications Developer (Location - Chennai) | [Apply](https://www.linkedin.com/jobs/view/4248974257) |
+| 2026-12-08 | Senior Application Developer | [Apply](https://www.linkedin.com/jobs/view/4498695943) |
+| 2026-12-06 | Senior Applications Developer (Salesforce - Chennai) | [Apply](https://www.linkedin.com/jobs/view/4452707052) |
 
 ## UST - Bengaluru, Karnataka, India
 | Date | Job Title | Link |
 |---|---|---|
 | 2026-12-16 | Architect I - Enterprise Solutions (Salesforce + SAP Integration) | [Apply](https://www.linkedin.com/jobs/view/4438722491) |
+| 2026-12-11 | Lead I - Data Engineering | [Apply](https://www.linkedin.com/jobs/view/4483025606) |
 | 2026-12-02 | Lead I - Enterprise Solutions (Salesforce Developer) | [Apply](https://www.linkedin.com/jobs/view/4495186274) |
 
 ## UST - Hyderabad, Telangana, India
 | Date | Job Title | Link |
 |---|---|---|
-| 2026-12-17 | Lead I - SFDC Developer | [Apply](https://www.linkedin.com/jobs/view/4493434594) |
 | 2026-12-10 | Lead I - Enterprise Solutions (Senior Salesforce Developer) | [Apply](https://www.linkedin.com/jobs/view/4490898978) |
 
 ## UST - Kochi, Kerala, India
@@ -2033,6 +2357,7 @@ Senior Salesforce Developer (India) | [Apply](https://www.linkedin.com/jobs/view
 ## UST - Noida, Uttar Pradesh, India
 | Date | Job Title | Link |
 |---|---|---|
+| 2026-12-07 | Lead I - SFDC GTM Business Analyst | [Apply](https://www.linkedin.com/jobs/view/4496453469) |
 | 2026-12-04 | Lead I - SFDC Revenue Cloud Developer | [Apply](https://www.linkedin.com/jobs/view/4488501751) |
 
 ## UST - Trivandrum, Kerala, India
@@ -2040,8 +2365,9 @@ Senior Salesforce Developer (India) | [Apply](https://www.linkedin.com/jobs/view
 |---|---|---|
 | 2026-12-11 | Lead I - Software Testing (Salesforce CPQ QA Engineer) | [Apply](https://www.linkedin.com/jobs/view/4491386965) |
 | 2026-12-10 | Lead I - Enterprise Solutions (Salesforce Developer) | [Apply](https://www.linkedin.com/jobs/view/4498714814) |
-| 2026-12-02 | Architect II - Software Testing (Salesforce QA Manager) | [Apply](https://www.linkedin.com/jobs/view/4495170913) |
 | 2026-12-02 | Architect I - Enterprise Solutions (Salesforce Senior /Lead Developer) | [Apply](https://www.linkedin.com/jobs/view/4495179459) |
+| 2026-12-02 | Lead I - Software Testing (Salesforce QA Engineer Lead) | [Apply](https://www.linkedin.com/jobs/view/4495169935) |
+| 2026-12-02 | Architect II - Software Testing (Salesforce QA Manager) | [Apply](https://www.linkedin.com/jobs/view/4495170913) |
 
 ## Uber - Gurugram, Haryana, India
 | Date | Job Title | Link |
@@ -2056,17 +2382,32 @@ Senior Salesforce Developer (India) | [Apply](https://www.linkedin.com/jobs/view
 ## Universal Robots - Greater Kolkata Area
 | Date | Job Title | Link |
 |---|---|---|
-| 2026-11-30 | IT Solutions Analyst (Universal Robots, Bangalore - India) | [Apply](https://www.linkedin.com/jobs/view/4487143445) |
+| 2026-11-30 | IT Solutions Analyst (Universal Robots, Bangalore - India) | [Apply](https://www.linkedin.com/jobs/view/4487141554) |
 
 ## VML - Mumbai Metropolitan Region
 | Date | Job Title | Link |
 |---|---|---|
 | 2026-11-04 | SFCC Frontend Developer | [Apply](https://www.linkedin.com/jobs/view/4487244360) |
 
+## VOIS - Pune Division, Maharashtra, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-11 | Senior Salesforce Developer - VOIS | [Apply](https://www.linkedin.com/jobs/view/4499163901) |
+
+## Valtech - Bengaluru, Karnataka, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-18 | Salesforce Service Cloud - Developer | [Apply](https://www.linkedin.com/jobs/view/4487736304) |
+
 ## Varex Imaging Corporation - Visakhapatnam, Andhra Pradesh, India
 | Date | Job Title | Link |
 |---|---|---|
 | 2026-11-27 | Salesforce Developer (CPQ & MuleSoft) | [Apply](https://www.linkedin.com/jobs/view/4495812014) |
+
+## Verint - Greater Bengaluru Area
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-02 | Salesforce Support Representative | [Apply](https://www.linkedin.com/jobs/view/4495120027) |
 
 ## Verint - India
 | Date | Job Title | Link |
@@ -2078,30 +2419,30 @@ Senior Salesforce Developer (India) | [Apply](https://www.linkedin.com/jobs/view
 |---|---|---|
 | 2026-12-04 | Salesforce Support Representative | [Apply](https://www.linkedin.com/jobs/view/4498586553) |
 
+## Vertex Inc. - Hyderabad, Telangana, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-10 | Commercial Data Architect | [Apply](https://www.linkedin.com/jobs/view/4491365947) |
+
+## Viraaj HR Solutions Private Limited - Hyderabad, Telangana, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-07 | Salesforce Developer | [Apply](https://www.linkedin.com/jobs/view/4498094190) |
+
 ## Viraaj HR Solutions Private Limited - Pune Division, Maharashtra, India
 | Date | Job Title | Link |
 |---|---|---|
 | 2026-12-07 | Salesforce Developer | [Apply](https://www.linkedin.com/jobs/view/4498084633) |
 
-## Vivantify Technology Solutions India Pvt. Ltd. - Bengaluru, Karnataka, India
+## Vontier - Bengaluru, Karnataka, India
 | Date | Job Title | Link |
 |---|---|---|
-| 2026-11-05 | Associate Principal – Salesforce Manufacturing Cloud Technical Architect | [Apply](https://www.linkedin.com/jobs/view/4486580946) |
-
-## WPP Enterprise Solutions - Mumbai, Maharashtra, India
-| Date | Job Title | Link |
-|---|---|---|
-| 2026-11-17 | Salesforce Marketing Cloud Tech Lead | [Apply](https://www.linkedin.com/jobs/view/4490403542) |
+| 2026-12-18 | Marketing Analytics Specialist | [Apply](https://www.linkedin.com/jobs/view/4495567903) |
 
 ## Walmart Global Tech India - Bengaluru, Karnataka, India
 | Date | Job Title | Link |
 |---|---|---|
 | 2026-12-08 | (IND) PRINCIPAL, SOFTWARE ENGINEER | [Apply](https://www.linkedin.com/jobs/view/4490635572) |
-
-## Walmart Global Tech India - Chennai, Tamil Nadu, India
-| Date | Job Title | Link |
-|---|---|---|
-| 2026-12-11 | SENIOR, SOFTWARE ENGINEER | [Apply](https://www.linkedin.com/jobs/view/4499194188) |
 
 ## WebPT - Hyderabad, Telangana, India
 | Date | Job Title | Link |
@@ -2113,20 +2454,41 @@ Senior Salesforce Developer (India) | [Apply](https://www.linkedin.com/jobs/view
 |---|---|---|
 | 2026-12-03 | Salesforce Developer | [Apply](https://www.linkedin.com/jobs/view/4498146217) |
 
+## WillWare Technologies - Mumbai, Maharashtra, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-01 | Salesforce Sales Cloud Developer | [Apply](https://www.linkedin.com/jobs/view/4496754339) |
+
+## WillWare Technologies - Pune District, Maharashtra, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-03 | Salesforce - Conga CLM | [Apply](https://www.linkedin.com/jobs/view/4498148029) |
+
 ## Williams-Sonoma, Inc. - Pune Division, Maharashtra, India
 | Date | Job Title | Link |
 |---|---|---|
 | 2026-12-15 | Senior Software Engineer – Salesforce Agentforce | [Apply](https://www.linkedin.com/jobs/view/4478385688) |
 
+## Wissen Technology - Mumbai Metropolitan Region
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-11-12 | Salesforce Developer (Agentforce) | [Apply](https://www.linkedin.com/jobs/view/4489097710) |
+
+## Wolters Kluwer - Pune/Pimpri-Chinchwad Area
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-16 | Lead Enterprise Architect (Salesforce Architect) (Sales/Service Cloud + CPQ) | [Apply](https://www.linkedin.com/jobs/view/4415059917) |
+
+## Worxwide Consulting - Greater Delhi Area
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-16 | Director Sales - Salesforce and AI | [Apply](https://www.linkedin.com/jobs/view/4501173162) |
+
 ## YASH Technologies - Hyderabad, Telangana, India
 | Date | Job Title | Link |
 |---|---|---|
+| 2026-12-03 | Sr. Software Engineer - SnowFlake Job | [Apply](https://www.linkedin.com/jobs/view/4497308320) |
 | 2026-11-05 | Consultant - SAP SF- EC Job | [Apply](https://www.linkedin.com/jobs/view/4486582802) |
-
-## YASH Technologies - Pune Division, Maharashtra, India
-| Date | Job Title | Link |
-|---|---|---|
-| 2026-11-05 | Consultant - SAP (SuccessFactors)- LMS JD Job | [Apply](https://www.linkedin.com/jobs/view/4486579885) |
 
 ## Yext - Hyderabad, Telangana, India
 | Date | Job Title | Link |
@@ -2138,40 +2500,52 @@ Senior Salesforce Developer (India) | [Apply](https://www.linkedin.com/jobs/view
 |---|---|---|
 | 2026-12-10 | Senior Software Engineer - Salesforce Developer | [Apply](https://www.linkedin.com/jobs/view/4498362940) |
 
-## Zebra Technologies - Bengaluru, Karnataka, India
-| Date | Job Title | Link |
-|---|---|---|
-| 2026-12-08 | Enterprise Systems Analyst, Advisor | [Apply](https://www.linkedin.com/jobs/view/4427380652) |
-
 ## Zenoti - Hyderabad, Telangana, India
 | Date | Job Title | Link |
 |---|---|---|
 | 2026-11-06 | Sales Operations Analyst | [Apply](https://www.linkedin.com/jobs/view/4488110657) |
 
-## Zensar Technologies - Pune District, Maharashtra, India
+## Zensar Technologies - Pune Division, Maharashtra, India
 | Date | Job Title | Link |
 |---|---|---|
-| 2026-12-07 | Salesforce B2B Commerce Architect | [Apply](https://www.linkedin.com/jobs/view/4498059307) |
+| 2026-12-18 | DE&A - Core - Cloud Data Engineering - Snowflake Data Engineering | [Apply](https://www.linkedin.com/jobs/view/4495051122) |
+| 2026-12-16 | DE&A - Core - Cloud Data Engineering - Snowflake Developer | [Apply](https://www.linkedin.com/jobs/view/4468084564) |
 
 ## Ziff Davis - India
 | Date | Job Title | Link |
 |---|---|---|
 | 2026-12-07 | Senior Salesforce Developer | [Apply](https://www.linkedin.com/jobs/view/4499252516) |
 
+## Zluri - Bengaluru, Karnataka, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-11-30 | Senior Salesforce Developer | [Apply](https://www.linkedin.com/jobs/view/4496323402) |
+
+## Zoom - Bengaluru, Karnataka, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-18 | Account Executive, Mid-Market | [Apply](https://www.linkedin.com/jobs/view/4487745596) |
+
 ## airtel - Pune City, Maharashtra, India
 | Date | Job Title | Link |
 |---|---|---|
 | 2026-11-30 | Salesforce Developer Lead (5-8 Years) | [Apply](https://www.linkedin.com/jobs/view/4494569223) |
 
-## dentsu - Pune District, Maharashtra, India
+## algoleap - Hyderabad, Telangana, India
 | Date | Job Title | Link |
 |---|---|---|
-| 2026-11-19 | Salesforce Solution Architect | [Apply](https://www.linkedin.com/jobs/view/4492162904) |
+| 2026-12-04 | Data Engineer | [Apply](https://www.linkedin.com/jobs/view/4480056791) |
+
+## dentsu - Pune City, Maharashtra, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-11-19 | SF Data Cloud consultant | [Apply](https://www.linkedin.com/jobs/view/4492147622) |
 
 ## dotSolved Systems Inc. - Chennai, Tamil Nadu, India
 | Date | Job Title | Link |
 |---|---|---|
 | 2026-12-04 | Sr Salesforce Developer | [Apply](https://www.linkedin.com/jobs/view/4497504411) |
+| 2026-12-02 | Snowflake Developer | [Apply](https://www.linkedin.com/jobs/view/4497117033) |
 
 ## griddable.io - Greater Kolkata Area
 | Date | Job Title | Link |
@@ -2180,6 +2554,17 @@ Senior Salesforce Developer (India) | [Apply](https://www.linkedin.com/jobs/view
 | 2026-12-14 | Salesforce Technical Architect - Education cloud | [Apply](https://www.linkedin.com/jobs/view/4501993155) |
 | 2026-12-11 | Director, Technical Consulting – Salesforce Principal Architect (Consumer Goods Domain) | [Apply](https://www.linkedin.com/jobs/view/4501367687) |
 | 2026-12-03 | Director, Technical Consulting (Salesforce Marketing Cloud) | [Apply](https://www.linkedin.com/jobs/view/4497881667) |
+| 2026-11-04 | Salesforce DevOps - Technical Architect | [Apply](https://www.linkedin.com/jobs/view/4487209195) |
+
+## griddable.io - Mumbai Metropolitan Region
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-10-30 | Director, Solutions Builder (Builder Portfolio Leader) | [Apply](https://www.linkedin.com/jobs/view/4485294030) |
+
+## insightsoftware - Bengaluru, Karnataka, India
+| Date | Job Title | Link |
+|---|---|---|
+| 2026-12-09 | Quote Desk Analyst | [Apply](https://www.linkedin.com/jobs/view/4500275078) |
 
 ## mindZvue - Hyderabad, Telangana, India
 | Date | Job Title | Link |
@@ -2190,7 +2575,6 @@ Senior Salesforce Developer (India) | [Apply](https://www.linkedin.com/jobs/view
 | Date | Job Title | Link |
 |---|---|---|
 | 2026-11-22 | Senior Salesforce Developer – AI & Agentforce | [Apply](https://www.linkedin.com/jobs/view/4502353421) |
-| 2026-11-22 | Revenue Cloud Technical Lead – RCA & Agentforce | [Apply](https://www.linkedin.com/jobs/view/4502344929) |
 
 ## mindZvue - Pune Division, Maharashtra, India
 | Date | Job Title | Link |
